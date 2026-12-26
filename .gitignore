@@ -1,0 +1,14 @@
+out/
+.signing/
+*.jks
+*.keystore
+*.p12
+*.apk
+*.apk.idsig
+*.dat
+*.pem
+*.key
+.DS_Store
+__pycache__/
+.env
+.env.*

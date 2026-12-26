@@ -1,0 +1,165 @@
+{
+  "generator": "OpenAI built-in ImageGen",
+  "reference": {
+    "file": "reference.png",
+    "provenance": "User-provided visual reference, used for character appearance and costumes.",
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "2e1e2c418b7bb32caf119e7c04fb715dadd6ea11524d9842ba47d59ac71b99a9"
+  },
+  "puzzles": {
+    "originals": [
+      {
+        "file": "puzzles-a-original.png",
+        "size": [
+          1254,
+          1254
+        ],
+        "sha256": "bcd739b9bb9c81779e23036c97a2e3ef134fa16303535fc9f5b0aefd2305c1b6",
+        "prompt": "Use the provided source image for character identity and recognizable exact costumes only. Generate original scenes and poses for a four-year-old's jigsaw puzzles. EXACT 2x2 square contact sheet, each tile exactly square and occupies one quadrant edge to edge, no gutters, no text or panels beyond the four art tiles. top left Chase at a sunny town crosswalk with bright blue police vehicle, striped crossing and nearby red flowers; top right Marshall at a fire station watering a garden with a curled hose, red truck, flowers and hanging bell; bottom left Rubble playing construction helper by yellow mini bulldozer, pastel blocks and a wooden bridge; bottom right Zuma aboard a buoyant orange hovercraft on an azure shore, pink starfish, waves, rocks and a bell buoy. Big, joyful sharp-eyed faces, preserve the individual character features from source. Attractive detailed 16-bit pixel game illustration using small controlled pixel clusters, vivid original compositions, each image with landmark shapes and color shifts in all four quadrants so a 5x5 jigsaw has recognizable pieces. Pixel style lightly and carefully treated, carefully readable eyes, no chunky low resolution sprite blocks, full-bleed per tile, no repeating side palette, no lettering or signatures."
+      },
+      {
+        "file": "puzzles-b-original.png",
+        "size": [
+          1254,
+          1254
+        ],
+        "sha256": "22e2949d01e1632b4828933daf728b20ee40e064005d3ba0cdf4f6ac424b290d",
+        "prompt": "Use the provided source image for character identity and recognizable exact costumes only. Generate original scenes and poses for a four-year-old's jigsaw puzzles. EXACT 2x2 square contact sheet, each tile exactly square and occupies one quadrant edge to edge, no gutters, no text or panels beyond the four art tiles. top left Rocky near a colorful woodland recycling workshop with green cart, tools and bright useful materials; top right Skye flying low over a vivid wildflower valley in her pink flight gear, sunset, colorful windsock and far hills; bottom left Chase with Marshall by a bright sunny town-festival arch, streamers and colorful bunting, two sharply readable faces; bottom right Skye and Zuma at a beach rescue picnic, pink helicopter parked beside orange hovercraft, striped umbella, shells and turquoise water. Big, joyful sharp-eyed faces, preserve the individual character features from source. Attractive detailed 16-bit pixel game illustration using small controlled pixel clusters, vivid original compositions, each image with landmark shapes and color shifts in all four quadrants so a 5x5 jigsaw has recognizable pieces. Pixel style lightly and carefully treated, carefully readable eyes, no chunky low resolution sprite blocks, full-bleed per tile, no repeating side palette, no lettering or signatures."
+      }
+    ],
+    "export": "Crop each 627×627 tile with a two-pixel inset on all edges to exclude the generated sheet divider. Downsample to 240×240 using Lanczos and save as opaque 8-bit RGB PNG.",
+    "inspection": "Reviewed all eight exported puzzles at 240×240. Every quarter includes distinct graphic features for a 5×5 puzzle.",
+    "assets": [
+      {
+        "scene": "Chase at the sunny crosswalk",
+        "sourceRegion": [
+          2,
+          2,
+          623,
+          623
+        ],
+        "runtime": "../../res/drawable-nodpi/pic_patrol0.png",
+        "size": [
+          240,
+          240
+        ],
+        "sha256": "c3d2a601daab53d5df10b1362a8ae97d2f157f042878955ac06ad0e4f23710b2"
+      },
+      {
+        "scene": "Marshall watering the fire station garden",
+        "sourceRegion": [
+          629,
+          2,
+          623,
+          623
+        ],
+        "runtime": "../../res/drawable-nodpi/pic_patrol1.png",
+        "size": [
+          240,
+          240
+        ],
+        "sha256": "39a650ebe4cc8e1ce6490b80560bbd3fc3a033f545473065893f02feda87ebeb"
+      },
+      {
+        "scene": "Rubble at the bridge worksite",
+        "sourceRegion": [
+          2,
+          629,
+          623,
+          623
+        ],
+        "runtime": "../../res/drawable-nodpi/pic_patrol2.png",
+        "size": [
+          240,
+          240
+        ],
+        "sha256": "09b974e27630e78d6d3858163d705390fef8073a5dcd3a2dab36e47dc8bf093e"
+      },
+      {
+        "scene": "Zuma on the bay",
+        "sourceRegion": [
+          629,
+          629,
+          623,
+          623
+        ],
+        "runtime": "../../res/drawable-nodpi/pic_patrol3.png",
+        "size": [
+          240,
+          240
+        ],
+        "sha256": "5a0a848277e5f7e37e1ec4c3c454dfc85d9f723f0e1d2ec3598d12210aa6939f"
+      },
+      {
+        "scene": "Rocky at the woodland workshop",
+        "sourceRegion": [
+          2,
+          2,
+          623,
+          623
+        ],
+        "runtime": "../../res/drawable-nodpi/pic_patrol4.png",
+        "size": [
+          240,
+          240
+        ],
+        "sha256": "5e0b7b0192a131660d00ab9d38e60c1edffab6b5e85e23707367cf488726b896"
+      },
+      {
+        "scene": "Skye above the flower valley",
+        "sourceRegion": [
+          629,
+          2,
+          623,
+          623
+        ],
+        "runtime": "../../res/drawable-nodpi/pic_patrol5.png",
+        "size": [
+          240,
+          240
+        ],
+        "sha256": "5d855edf5c67464e1575380f656e23451831891be65f232b510b79879a103fd7"
+      },
+      {
+        "scene": "Chase and Marshall at the town festival",
+        "sourceRegion": [
+          2,
+          629,
+          623,
+          623
+        ],
+        "runtime": "../../res/drawable-nodpi/pic_patrol6.png",
+        "size": [
+          240,
+          240
+        ],
+        "sha256": "a92c24c195edf6e1a642ccf4ae4f1c46818093f87373734f0ee130bcfebbb77d"
+      },
+      {
+        "scene": "Skye and Zuma at the beach picnic",
+        "sourceRegion": [
+          629,
+          629,
+          623,
+          623
+        ],
+        "runtime": "../../res/drawable-nodpi/pic_patrol7.png",
+        "size": [
+          240,
+          240
+        ],
+        "sha256": "74aeaaf4fb578b8d481e73898daabbe85cbc1e8a0d0bcafe0191075d885739b7"
+      }
+    ]
+  },
+  "coloring": {
+    "status": "No runtime assets were created. ImageGen output moderation blocked the initial and follow-up attempts.",
+    "attemptPrompts": [
+      "Use the six pups from the attached source image as direct character identity reference, preserving their expressive ears, faces and costume shapes. Render an EXACT 3-columns × 2-rows sheet of six isolated clean preschool coloring book drawings, each with white space in its own evenly sized square cell. top left Rubble crouching in yellow-builder uniform and helmet from reference, top middle Marshall in firefighter helmet and jacket with several completely outlined Dalmatian spots, top right Chase in his police hat and vest with closed simple patches; bottom left Zuma in round water helmet and vest, bottom middle Rocky in baseball cap and recycling outfit, bottom right Skye in aviator goggles, pink vest shape and softly drooping ears. Keep each puppy alone and original playful sitting or standing poses. This is six pure BLACK INK and WHITE coloring pages, any colors mentioned denote clothing identity only, no colored pixels, no ground, no scenery, no shadows, no gray, no text, no internal shading or hatching. Bold clean smoothly rounded outlines everywhere, sufficiently thick and unequivocally closed with no gaps, keep all colorable regions broad (great for touch-to-fill on a 202px screen). Black pupils and small black nose acceptable, keep iris shapes large and cheek, uniform, head and belly outlines closed cleanly. One large full-body puppy per tile, recognizable mostly frontal face, keep 8% untouched white margin all around. All six designs genuinely different, strictly one subject per cell, no gridlines or dividers, no extra props.",
+      "Create a printable coloring book contact sheet of six friendly cartoon dogs for a preschool coloring activity, using the supplied group photograph as the visual reference for their uniforms, faces and ear shapes. Six individual isolated cartoon quadruped puppies, wearing their complete rescue uniforms. Top row left to right: stocky builder with hard hat, spotted firefighter with brimmed helmet, upright-eared police dog with a peaked cap. Bottom row left to right: floppy-eared water rescuer with round helmet, pointy-eared recycling helper with baseball cap, small floppy-eared airplane pilot with aviator goggles. Grid exactly three columns and two rows with each dog centered in a separate equally-sized square on clean white with wide empty white gutters. No dividers. All puppies seated on their four paws in neutral or friendly poses. Classic children's coloring-page visual: black smooth closed large outlines, simple big white areas ready for coloring, lightly simplified consistent stroke weight, pure white backdrop with no shadows, no gray, no text, no decorations or unrelated objects. Every puppy's eyes, ears, costume and paws remain fully visible within their cell."
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "method": "Manual SVG portrait drawing with individually drawn B\u00e9zier contours based on the user-provided group reference and the corresponding puzzle artwork. No generative model was used for this set of coloring pages.",
+  "reference": "../reference.png",
+  "referenceSha256": "2e1e2c418b7bb32caf119e7c04fb715dadd6ea11524d9842ba47d59ac71b99a9",
+  "runtimeSize": [
+    202,
+    202
+  ],
+  "output": "Opaque 8-bit RGB PNG on white, rasterized from the SVG using librsvg. Main stroke is 2.8 px.",
+  "checks": "Inspected 1:1 line and fill previews. The actual Java ColorRegions implementation accepted every interior fill at a required-area threshold of 100 pixels, completed all six pages and kept exterior pixels unchanged.",
+  "assets": [
+    {
+      "character": "Chase",
+      "vector": "gonshchik.svg",
+      "vectorSha256": "85cc1651043549bccc62dae6a36d59a232f26757695c6798af32df5c99dec583",
+      "referencePuzzle": "../../../res/drawable-nodpi/pic_patrol0.png",
+      "referencePuzzleSha256": "c3d2a601daab53d5df10b1362a8ae97d2f157f042878955ac06ad0e4f23710b2",
+      "runtime": "../../../res/drawable-nodpi/line40.png",
+      "runtimeSha256": "788dc93e16c506ae619ed50a7645b1857cfe4b077882fde8d9ef6430f3b74fcb",
+      "essentialFillRegions": 17
+    },
+    {
+      "character": "Marshall",
+      "vector": "marshall.svg",
+      "vectorSha256": "8ad3b17eff91cad8e1018db044620d70d42531afe1db26aecda31044a3790c92",
+      "referencePuzzle": "../../../res/drawable-nodpi/pic_patrol1.png",
+      "referencePuzzleSha256": "39a650ebe4cc8e1ce6490b80560bbd3fc3a033f545473065893f02feda87ebeb",
+      "runtime": "../../../res/drawable-nodpi/line41.png",
+      "runtimeSha256": "04b3d48412d9bd90565121e8b557c227369cc78034d7606b4eec1853107f2084",
+      "essentialFillRegions": 17
+    },
+    {
+      "character": "Rubble",
+      "vector": "krepysh.svg",
+      "vectorSha256": "9f822d85d1076693db6f5e8ab1acb857cf7e86a9742264e28bc58c1ff07fb0d9",
+      "referencePuzzle": "../../../res/drawable-nodpi/pic_patrol2.png",
+      "referencePuzzleSha256": "09b974e27630e78d6d3858163d705390fef8073a5dcd3a2dab36e47dc8bf093e",
+      "runtime": "../../../res/drawable-nodpi/line42.png",
+      "runtimeSha256": "248d01a9ed6441cb52084126fbc13a6962c2d51df769ad027f052de0be368bc7",
+      "essentialFillRegions": 14
+    },
+    {
+      "character": "Zuma",
+      "vector": "zuma.svg",
+      "vectorSha256": "67a6eb7f66853048f4385d54775200926c6d27707cb51e7cff93c1c532c901cf",
+      "referencePuzzle": "../../../res/drawable-nodpi/pic_patrol3.png",
+      "referencePuzzleSha256": "5a0a848277e5f7e37e1ec4c3c454dfc85d9f723f0e1d2ec3598d12210aa6939f",
+      "runtime": "../../../res/drawable-nodpi/line43.png",
+      "runtimeSha256": "3802bb20842a738fec98f0ef178c2493226f765f9d1f260b894a339a7625c484",
+      "essentialFillRegions": 15
+    },
+    {
+      "character": "Rocky",
+      "vector": "rocky.svg",
+      "vectorSha256": "888ae9eb0c7087754fd0184101e02006dce03cc5d0b6658d03b841726782f6c7",
+      "referencePuzzle": "../../../res/drawable-nodpi/pic_patrol4.png",
+      "referencePuzzleSha256": "5e0b7b0192a131660d00ab9d38e60c1edffab6b5e85e23707367cf488726b896",
+      "runtime": "../../../res/drawable-nodpi/line44.png",
+      "runtimeSha256": "00c6e020a95c736a70e81663dc41ab5b7b0409ec6030eb0f1f58a848dae57e9b",
+      "essentialFillRegions": 15
+    },
+    {
+      "character": "Skye",
+      "vector": "skye.svg",
+      "vectorSha256": "c3089e99b5ff221cfcdd91faef14bfd6d18b7d5be30143a7a1c157460d42fee6",
+      "referencePuzzle": "../../../res/drawable-nodpi/pic_patrol5.png",
+      "referencePuzzleSha256": "5d855edf5c67464e1575380f656e23451831891be65f232b510b79879a103fd7",
+      "runtime": "../../../res/drawable-nodpi/line45.png",
+      "runtimeSha256": "c6a7ff8a0748e298a5c9c1571fddad7691de2744ee779c36d6a33b99c0923e88",
+      "essentialFillRegions": 26
+    }
+  ]
+}

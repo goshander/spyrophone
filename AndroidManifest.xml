@@ -1,0 +1,24 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="local.kids" android:versionCode="3" android:versionName="3.0">
+ <uses-sdk android:minSdkVersion="10" android:targetSdkVersion="10"/>
+ <application android:label="Спайрофон" android:icon="@drawable/mascot" android:theme="@android:style/Theme.NoTitleBar.Fullscreen">
+  <activity android:name=".Home" android:screenOrientation="portrait" android:launchMode="singleTask" android:exported="true">
+   <intent-filter>
+    <action android:name="android.intent.action.MAIN"/>
+    <category android:name="android.intent.category.HOME"/>
+    <category android:name="android.intent.category.DEFAULT"/>
+   </intent-filter>
+   <intent-filter>
+    <action android:name="android.intent.action.MAIN"/>
+    <category android:name="android.intent.category.LAUNCHER"/>
+   </intent-filter>
+  </activity>
+  <activity android:name=".Play" android:screenOrientation="portrait" android:exported="false"/>
+  <activity android:name=".More" android:screenOrientation="portrait" android:exported="false"/>
+  <activity android:name=".Bonus" android:screenOrientation="portrait" android:exported="false"/>
+  <activity android:name=".Rail" android:screenOrientation="portrait" android:exported="false"/>
+  <activity android:name=".Puzzle" android:screenOrientation="portrait" android:exported="false"/>
+  <activity android:name=".ColorBook" android:screenOrientation="portrait" android:exported="false"/>
+  <activity android:name=".Flight" android:screenOrientation="portrait" android:exported="false"/>
+  <activity android:name=".Instruments" android:screenOrientation="portrait" android:exported="false"/>
+ </application>
+</manifest>

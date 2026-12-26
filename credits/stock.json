@@ -1,0 +1,179 @@
+{
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "licenseText": "licenses-01-05/CC0-1.0.txt",
+  "music": {
+    "music_01.m4a": {
+      "title": "Children's March Theme",
+      "author": "Cleyton Kauffman",
+      "sourcePage": "https://opengameart.org/content/childrens-march-theme",
+      "downloadUrl": "https://opengameart.org/sites/default/files/childrens_march_theme.zip",
+      "archiveMember": "Children's March Theme.wav",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": "licenses-01-05/01-source.html",
+      "attributionRequired": false,
+      "originalSha256": "feea4abc34d3ba19a742603bedc2619b75820e1bef423773ccaae03538f7f02a",
+      "authorProfileUrl": "https://opengameart.org/users/cleytonkauffman",
+      "excerptSha256": "9c1836e76ebc08bb42aaaa2162f6445775c8a90de50045c184424f5803496ccd",
+      "androidSha256": "d3a1ef69eb513fd7f11bfd267564102b65c362a89b332d7e0c8e413ab67803c9"
+    },
+    "music_02.m4a": {
+      "title": "Crystal Beach",
+      "author": "iamoneabe",
+      "sourcePage": "https://opengameart.org/content/crystal-beach",
+      "downloadUrl": "https://opengameart.org/sites/default/files/crystal_beach.wav",
+      "archiveMember": null,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": "licenses-01-05/02-source.html",
+      "attributionRequired": false,
+      "originalSha256": "cfe1be67784de44ced4c893096f3f0d9c07abcbf4eaafed82e407a04b50a5553",
+      "authorProfileUrl": "https://opengameart.org/users/iamoneabe",
+      "excerptSha256": "308f2f9f94989cc069921e4d1c9c1b35c91ccd6aa031f24564e3617f542aa45e",
+      "androidSha256": "659965ab4601865380b4368de3a05da39b5f531e6aa4bef8f04e621ba7a2429a"
+    },
+    "music_03.m4a": {
+      "title": "Happy Lullaby (song17)",
+      "author": "The Cynic Project / cynicmusic",
+      "sourcePage": "https://opengameart.org/content/happy-lullaby-song17",
+      "downloadUrl": "https://opengameart.org/sites/default/files/song17.mp3",
+      "archiveMember": null,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": "licenses-01-05/03-source.html",
+      "attributionRequired": false,
+      "originalSha256": "9fa0b0e96860eace536fa36f4e9c2c1284db894a8df3cdaa19ddae429b1bfd42",
+      "authorProfileUrl": "https://opengameart.org/users/cynicmusic",
+      "excerptSha256": "70393a2b74ceb72d85911a2f8f6511fc248632963a2221e0ee50870b212a8b23",
+      "androidSha256": "4b323df8262071465881dab6b18b0281fdf24a4a46d236930d3682b247035c1d"
+    },
+    "music_04.m4a": {
+      "title": "Shop Theme",
+      "author": "Cleyton Kauffman",
+      "sourcePage": "https://opengameart.org/content/shop-theme",
+      "downloadUrl": "https://opengameart.org/sites/default/files/shop_theme.zip",
+      "archiveMember": "shop_theme/Buy Something!.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": "licenses-01-05/04-source.html",
+      "attributionRequired": false,
+      "originalSha256": "127e5556a7ef9d944e5a44b012ffc6f833fa673c4c2091b71909159b9965c836",
+      "authorProfileUrl": "https://opengameart.org/users/cleytonkauffman",
+      "excerptSha256": "7bcd0f8b39c0c09f5352f512ae18bec0a814a392a5cf698568c523956bf5f000",
+      "androidSha256": "aa2f5c58eb2bca4e00f3941ca52ec1c4e8fcc9c7e76e7e39b5cc0871a8b24cf6"
+    },
+    "music_05.m4a": {
+      "title": "Snow City Theme",
+      "author": "Tarush Singhal AKA Faccio",
+      "sourcePage": "https://opengameart.org/content/snow-city-theme",
+      "downloadUrl": "https://opengameart.org/sites/default/files/snow_city.mp3",
+      "archiveMember": null,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": "licenses-01-05/05-source.html",
+      "attributionRequired": false,
+      "originalSha256": "e922e52628df636a511f2140527ce8ad42f013e7bf6e3d84b8a9daabb305c56a",
+      "authorProfileUrl": "https://opengameart.org/users/tarush-singhal",
+      "excerptSha256": "ca130c166038f393f37b481c8e82051c324d396f38492c345015407846e6be58",
+      "androidSha256": "629431780ea5098de11757868c26f8586988bf6304ecdd65c323a6f5f6c104f2"
+    },
+    "music_06.m4a": {
+      "sourcePage": "https://opengameart.org/content/another-august",
+      "download": "https://opengameart.org/sites/default/files/013_Another_August_0.mp3",
+      "title": "Another August",
+      "author": "Alex Smith (cynicmusic / The Cynic Project)",
+      "authorUrl": "https://opengameart.org/users/cynicmusic",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": "licenses-06-10/music-06-source.html",
+      "attributionRequired": false,
+      "sourceSha256": "6de6e4f770cda4d34db433e4df982deccb6877a8fcc5e32b48eeb57f770dec3b",
+      "excerptSha256": "67ddf844cc344cdd20793499dd3977d454a84df4b31dfcab4a019cdf42b3a70b",
+      "androidSha256": "5156b65a545361628779b3df70c46085d6ad0088fd90ab1d3b49041b9195eb62"
+    },
+    "music_07.m4a": {
+      "sourcePage": "https://opengameart.org/content/town-theme-rpg",
+      "download": "https://opengameart.org/sites/default/files/TownTheme.mp3",
+      "title": "Town Theme RPG",
+      "author": "Alex Smith (cynicmusic / The Cynic Project)",
+      "authorUrl": "https://opengameart.org/users/cynicmusic",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": "licenses-06-10/music-07-source.html",
+      "attributionRequired": false,
+      "sourceSha256": "2657861d5107d4a3c01ef81cb6a4d61ddd5e7a054b6da57e658373d79d0c3466",
+      "excerptSha256": "b0b77f4c7393816fe3e5595344170329482b0b62335ba53da09ecf35159a90c9",
+      "androidSha256": "54748f184307f8b735f8d58c0bde70a62bf2f35efa50a1101cdafa8721045c43"
+    },
+    "music_08.m4a": {
+      "sourcePage": "https://opengameart.org/content/a-new-town-rpg-theme",
+      "download": "https://opengameart.org/sites/default/files/025_A_New_Town.mp3",
+      "title": "A New Town (RPG Theme)",
+      "author": "Alex Smith (cynicmusic / The Cynic Project)",
+      "authorUrl": "https://opengameart.org/users/cynicmusic",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": "licenses-06-10/music-08-source.html",
+      "attributionRequired": false,
+      "sourceSha256": "8a83b97f06cad1052eea0a3fa8f65966db742e68275a1d82816773c820578ad2",
+      "excerptSha256": "b8272686f52c31a4e594fd3649d07fccc2807e07c08e324745578e964083b75a",
+      "androidSha256": "88da9b13f608484f089e55088d019fa9c414fcbc98f147cba397a8713ec8edb8"
+    },
+    "music_09.m4a": {
+      "sourcePage": "https://opengameart.org/content/calm-piano-1-vaporware",
+      "download": "https://opengameart.org/sites/default/files/003_Vaporware_2.mp3",
+      "title": "Calm Piano 1 (Vaporware)",
+      "author": "Alex Smith (cynicmusic / The Cynic Project)",
+      "authorUrl": "https://opengameart.org/users/cynicmusic",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": "licenses-06-10/music-09-source.html",
+      "attributionRequired": false,
+      "sourceSha256": "1697fa1b7ed6f3fe1eca4daa4f9d1a2eb3db8fe40a0f3c283529ab47e57b5b38",
+      "excerptSha256": "64c9cb529cae9de3d9331fc0c8cd039de37d453485d9c3b20c0dc85e0f1dc26c",
+      "androidSha256": "78865d720ce1ecd0c810b8c6976110e198d8fd0fa944e2e876a60a4c1c7cff46"
+    },
+    "music_10.m4a": {
+      "sourcePage": "https://opengameart.org/content/icy-realm-seven-and-eight",
+      "download": "https://opengameart.org/sites/default/files/019_seven_and_eight_7-8_combined_0.mp3",
+      "title": "Icy Realm - (Seven and Eight)",
+      "author": "Alex Smith (cynicmusic / The Cynic Project)",
+      "authorUrl": "https://opengameart.org/users/cynicmusic",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": "licenses-06-10/music-10-source.html",
+      "attributionRequired": false,
+      "sourceSha256": "9e7ab0685eade033a460ee51e7a63179ed2483b3d7560df3a34e9af83dd5bc72",
+      "excerptSha256": "a09fe2536ec2e08d02e64ba177d429f55599ad630d3d4bf2315ca999833a7696",
+      "androidSha256": "4a377f1ef499636ac7aaf2b1697c42055018f4d33246753f86bcf78caee7f9ca"
+    }
+  },
+  "kenney": {
+    "asset_page": "https://kenney.nl/assets/interface-sounds",
+    "download_url": "https://kenney.nl/media/pages/assets/interface-sounds/fa43c1dd4d-1677589452/kenney_interface-sounds.zip",
+    "archive_sha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+    "license_evidence": "licenses-effects/interface-sounds-License.txt",
+    "page_evidence": "licenses-effects/interface-sounds-page.html"
+  },
+  "effects": {
+    "tap.wav": {
+      "author": "Kenney Vleugels (Kenney.nl)",
+      "source": "licenses-effects/interface-sounds/Audio/click_001.ogg",
+      "sourceSha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9",
+      "androidSha256": "bd5430d4eb733d5925148da9afa24729835255b2da75c233bfe12480232da20b"
+    },
+    "star.wav": {
+      "author": "Kenney Vleugels (Kenney.nl)",
+      "source": "licenses-effects/interface-sounds/Audio/confirmation_002.ogg",
+      "sourceSha256": "33b17a9a9a2397c62b285c52c33a907fdffb476909c99e42dde603f6a7a8b12c",
+      "androidSha256": "e3f09662ef6f67150a94c0f4966e7206dd5d8eafe6c91df929301fc5954afc6e"
+    },
+    "crystal.wav": {
+      "author": "Kenney Vleugels (Kenney.nl)",
+      "source": "licenses-effects/interface-sounds/Audio/confirmation_001.ogg",
+      "sourceSha256": "063564703b6094d70718a3e787a55cc9141611e4ecd6b6637f8828f79b4a8c3a",
+      "androidSha256": "ba0b17ec4234196a4fac059dc3e90b15837bfaccd231088e0e3953c06493f4e4"
+    }
+  }
+}

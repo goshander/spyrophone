@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="202" height="202" viewBox="0 0 202 202">
+ <title>Marshall coloring portrait</title>
+ <rect width="202" height="202" fill="white"/>
+ <g fill="white" stroke="black" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M27 187 Q31 169 53 162 L76 153 H126 L151 161 Q172 167 177 187 Q148 194 102 193 Q54 194 27 187 Z" fill="white"/>
+    <path d="M43 189 Q47 170 61 162 L79 158 L86 174 L86 193 M160 190 Q155 170 142 162 L124 158 L116 174 L116 193" fill="none"/>
+    <path d="M67 154 Q99 164 135 154 L138 170 Q105 184 64 169 Z" fill="white"/>
+    <g transform="translate(102 180)" stroke-width="2.2">
+     <path d="M-11-8 Q-7-12 0-12 Q7-12 11-8 L9 2 Q6 8 0 11 Q-6 8-9 2 Z"/>
+     <g stroke-width="1.55"><path d="M0-8 Q4-5 3-2 Q6-3 7 0 Q8 7 1 8 Q-6 7-6 3 Q-6 0-3-3 Q-3 1-1 0 Q1-3 0-8 Z"/></g>
+    </g>
+    <path d="M49 73 C36 73 25 90 23 111 Q20 135 37 143 Q50 150 59 133 L64 96 Z" fill="white"/>
+    <path d="M146 71 Q170 78 177 102 Q183 124 169 143 Q156 156 146 140 L138 104 Z" fill="white"/>
+    <path d="M39 91 Q27 108 32 126 Q36 136 42 129 Q49 114 47 98 Z" fill="white"/>
+    <path d="M48 80 Q56 59 97 60 Q141 59 155 85 Q162 102 153 126 C151 153 128 170 103 171 Q68 172 49 149 Q40 130 43 112 Z" fill="white"/>
+
+    <path d="M147 87 Q154 82 159 88 Q164 93 159 99 Q152 103 148 97 Z" fill="white"/>
+    <path d="M162 104 Q172 102 174 111 Q174 118 168 121 Q160 121 158 114 Z" fill="white"/>
+    <path d="M152 123 Q160 119 164 129 Q163 137 156 138 Q151 134 152 123 Z" fill="white"/>
+    <path d="M137 111 Q147 107 151 113 Q154 121 147 125 Q139 123 137 111 Z" fill="white"/>
+    <path d="M49 135 Q53 126 59 129 Q66 132 64 139 Q57 145 52 142 Z" fill="white"/>
+    <path d="M61 81 Q74 76 86 81" fill="none" stroke-width="2.5"/>
+    <ellipse cx="74" cy="102" rx="14" ry="17" fill="white"/>
+    <ellipse cx="76" cy="105" rx="7.9799999999999995" ry="11.05" fill="white" stroke-width="2"/>
+    <ellipse cx="76" cy="106" rx="4.34" ry="7.48" fill="black" stroke-width="1.3"/>
+    <ellipse cx="74" cy="103" rx="2.1" ry="2.4" fill="white" stroke="none"/>
+    <ellipse cx="78" cy="109" rx="1.05" ry="1.15" fill="white" stroke="none"/>
+    <path d="M110 77 Q123 72 135 77" fill="none" stroke-width="2.5"/>
+    <ellipse cx="123" cy="98" rx="14" ry="17" fill="white"/>
+    <ellipse cx="121" cy="101" rx="7.9799999999999995" ry="11.05" fill="white" stroke-width="2"/>
+    <ellipse cx="121" cy="102" rx="4.34" ry="7.48" fill="black" stroke-width="1.3"/>
+    <ellipse cx="119" cy="99" rx="2.1" ry="2.4" fill="white" stroke="none"/>
+    <ellipse cx="123" cy="105" rx="1.05" ry="1.15" fill="white" stroke="none"/>
+    <path d="M85 116 Q97 106 110 115 Q113 119 107 125 Q97 135 87 126 Q82 122 85 116 Z" fill="black"/>
+    <ellipse cx="93" cy="115" rx="4" ry="1.6" fill="white" stroke="none"/>
+    <path d="M97 129 Q98 139 102 141" fill="none"/>
+    <path d="M80 139 Q102 150 125 137 Q124 152 113 157 Q94 165 80 139 Z" fill="white"/>
+    <path d="M89 148 Q94 145 102 151 Q112 147 116 151 Q111 168 102 170 Q90 169 89 148 Z" fill="white"/>
+    <path d="M102 152 Q104 158 102 162" fill="none" stroke-width="1.8"/>
+    <path d="M43 69 Q49 57 52 45 Q60 26 88 23 L96 14 Q108 15 115 22 Q145 25 153 44 Q160 55 159 67 Z" fill="white"/>
+    <path d="M47 62 Q100 45 158 61 Q175 66 178 74 Q150 84 98 77 Q48 85 25 77 Q21 71 47 62 Z" fill="white"/>
+    <path d="M66 54 Q70 39 78 35" fill="none"/>
+    <path d="M143 55 Q139 41 130 35" fill="none"/>
+    <g transform="translate(104 38) scale(1.05)" stroke-width="2.2">
+     <path d="M-11-8 Q-7-12 0-12 Q7-12 11-8 L9 2 Q6 8 0 11 Q-6 8-9 2 Z"/>
+     <g stroke-width="1.55"><path d="M-5 3 Q-4 0 0-1 Q4 0 5 3 Q5 6 2 5 Q0 4-2 5 Q-5 6-5 3 Z"/><circle cx="-5.5" cy="-2" r="1.15"/><circle cx="-1.8" cy="-5" r="1.25"/><circle cx="2.1" cy="-5" r="1.25"/><circle cx="5.6" cy="-2" r="1.15"/></g>
+    </g>
+ </g>
+</svg>

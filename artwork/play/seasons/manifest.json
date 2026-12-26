@@ -1,0 +1,314 @@
+{
+  "generator": "OpenAI built-in ImageGen",
+  "atlases": [
+    {
+      "file": "meadows-original.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "c21e7f0c0fb78f110f6af75f52f1e78268793c17feed5addd72400b51ee16197",
+      "prompt": "A perfectly regular 3 columns by 2 rows contact sheet with six independently square top-down illustrated preschool game meadow backgrounds, clean edge-to-edge panels exactly equally sized, zero gutters, no outlines or lettering. Smooth and colorful storybook game art, top-down orthographic, corners have small scenery elements, each tile's entire central 75 percent is quiet light ground with only low contrast texture. First tile a spring pink apple blossom orchard around pale grass; second tile summer lake garden with teal water and lily pads along only the edge; third tile orange autumn meadow with small pumpkins and fallen leaves near corners; fourth tile pale winter meadow with candy-blue ice corners and snowy evergreens; fifth tile lavender twilight glade with purple grasses and tiny flowers around the sides; sixth tile unused grass variant. Each of the six tiles is a self-contained background with no paths, no people, no animals, no butterflies, no sparkles in the central area. Highly readable silhouette contrast on each when small colorful sprites overlay, softer central ground and pretty decorative borders. No frames, gutters, text, gradients between tile boundaries, or checkerboard."
+    },
+    {
+      "file": "butterflies-original.png",
+      "size": [
+        1448,
+        1086
+      ],
+      "sha256": "5d290213c4012ad9f202d0d6c78eb5f8ee99eaafe57c7a55691a3c9fad7121c2",
+      "prompt": "A game sprite atlas, exactly 4 columns by 3 rows, twelve isolated transparent sprites. Each horizontal pair shows the same butterfly at exactly the same wing root position and scale in open-wing and folded-wing poses (folded wings about half width). All viewed top-down flying upward, bright soft molded cartoon 3D CGI, rounded playful varied shapes, wide clear patterns for ~55px game rendering. Row one pair left white with red tips and black speckles, pair right cyan and lime swallowtail with elongated wing tails. Row two pair left scarlet with cream circular spots, pair right peach with sky blue edging. Row three pair left black and vivid turquoise with an angular wing outline, pair right honey-gold and black striped tiger butterfly. Each sprite entirely inside its evenly sized cell, abundant fully transparent margins. No numbers, lettering, backgrounds or effects. Render asset pixels with true clean alpha."
+    }
+  ],
+  "export": "Crop five 512×512 meadow cells and resize to 224×224 opaque RGB PNG. Crop each pairs atlas at its body axis, restore clean alpha via a 28% black point, resample using Lanczos and export 8-bit RGBA poses. The narrow poses retain the body axis and are projected at 28–40 px width by the game. Existing meadow and butterfly 0–5 artwork were preserved.",
+  "inspection": "Inspected the six backgrounds at 224×224 and all twelve new wing poses at 1:1 gameplay dimensions over seasonal ground colors.",
+  "meadows": [
+    {
+      "name": "Spring orchard",
+      "sourceRegion": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "runtime": "../../../res/drawable-nodpi/meadow1.png",
+      "size": [
+        224,
+        224
+      ],
+      "sha256": "8566a6af0c3e25a6f078e0e77e45269d83187697b8ab123cfc86165a53306d16"
+    },
+    {
+      "name": "Summer lily pond",
+      "sourceRegion": [
+        512,
+        0,
+        512,
+        512
+      ],
+      "runtime": "../../../res/drawable-nodpi/meadow2.png",
+      "size": [
+        224,
+        224
+      ],
+      "sha256": "1fe5e0b8b7d68f2e6c3df2acd5f97f918e7859d9a2e959456fffadd0edc25a28"
+    },
+    {
+      "name": "Autumn meadow",
+      "sourceRegion": [
+        1024,
+        0,
+        512,
+        512
+      ],
+      "runtime": "../../../res/drawable-nodpi/meadow3.png",
+      "size": [
+        224,
+        224
+      ],
+      "sha256": "0fa3867302cbda11d79fdb3f369d887a1fa247d682e955fea78ec7efd9e3b163"
+    },
+    {
+      "name": "Winter clearing",
+      "sourceRegion": [
+        0,
+        512,
+        512,
+        512
+      ],
+      "runtime": "../../../res/drawable-nodpi/meadow4.png",
+      "size": [
+        224,
+        224
+      ],
+      "sha256": "638e7176df100bb7788c9feff1ac9666c23e51d889dead21f2e40abf5245b934"
+    },
+    {
+      "name": "Twilight glade",
+      "sourceRegion": [
+        512,
+        512,
+        512,
+        512
+      ],
+      "runtime": "../../../res/drawable-nodpi/meadow5.png",
+      "size": [
+        224,
+        224
+      ],
+      "sha256": "fba79d2495ef85966b14d1fb235225bc601c5556ccc9d873be72e6b2b2708476"
+    }
+  ],
+  "butterflies": [
+    {
+      "name": "White and scarlet speckled",
+      "poses": [
+        {
+          "pose": "open",
+          "sourceRegion": [
+            16,
+            0,
+            420,
+            356
+          ],
+          "runtime": "../../../res/drawable-nodpi/butterfly6_open.png",
+          "size": [
+            126,
+            103
+          ],
+          "sha256": "aeeda783fe874d9d2cca0d2e9d246d343ebc35bc19c94c187d47c5b39dba7a2a"
+        },
+        {
+          "pose": "closed",
+          "sourceRegion": [
+            482,
+            0,
+            150,
+            356
+          ],
+          "runtime": "../../../res/drawable-nodpi/butterfly6_closed.png",
+          "size": [
+            75,
+            103
+          ],
+          "sha256": "cba6118833100f007096537e31baa980fcdc6039f3d4910d50ed6265a5efbe80"
+        }
+      ]
+    },
+    {
+      "name": "Blue and lime swallowtail",
+      "poses": [
+        {
+          "pose": "open",
+          "sourceRegion": [
+            729,
+            0,
+            420,
+            356
+          ],
+          "runtime": "../../../res/drawable-nodpi/butterfly7_open.png",
+          "size": [
+            126,
+            103
+          ],
+          "sha256": "efc11c3cf9d87e60158221dc57ba7e8760f48883f67c3f840b8e3be1b32b641c"
+        },
+        {
+          "pose": "closed",
+          "sourceRegion": [
+            1207,
+            0,
+            150,
+            356
+          ],
+          "runtime": "../../../res/drawable-nodpi/butterfly7_closed.png",
+          "size": [
+            75,
+            103
+          ],
+          "sha256": "068c520f3b27ccdb371ffc3a356d85d9b17995d4c31d57d5aab3b1bf49830251"
+        }
+      ]
+    },
+    {
+      "name": "Scarlet with cream eyespots",
+      "poses": [
+        {
+          "pose": "open",
+          "sourceRegion": [
+            17,
+            350,
+            420,
+            356
+          ],
+          "runtime": "../../../res/drawable-nodpi/butterfly8_open.png",
+          "size": [
+            126,
+            103
+          ],
+          "sha256": "0f03b0a6ee6cc83f1476b0d84566d543a3174c7c684569d57430ec4fafabccb8"
+        },
+        {
+          "pose": "closed",
+          "sourceRegion": [
+            482,
+            350,
+            150,
+            356
+          ],
+          "runtime": "../../../res/drawable-nodpi/butterfly8_closed.png",
+          "size": [
+            75,
+            103
+          ],
+          "sha256": "d905f145b565213e70a647cbf7b4309822d753ca508da8fcc523383d12c4fb4f"
+        }
+      ]
+    },
+    {
+      "name": "Peach with a blue rim",
+      "poses": [
+        {
+          "pose": "open",
+          "sourceRegion": [
+            730,
+            350,
+            420,
+            356
+          ],
+          "runtime": "../../../res/drawable-nodpi/butterfly9_open.png",
+          "size": [
+            126,
+            103
+          ],
+          "sha256": "b29dd89a59afbcca9adb5fe00828969b24700ce6ff30da81671d434217c50ea4"
+        },
+        {
+          "pose": "closed",
+          "sourceRegion": [
+            1206,
+            350,
+            150,
+            356
+          ],
+          "runtime": "../../../res/drawable-nodpi/butterfly9_closed.png",
+          "size": [
+            75,
+            103
+          ],
+          "sha256": "cf1f8d9a691ad7f7ef53f714ad233287b84a4ff83f281ed01f6ba8a5bcfda0aa"
+        }
+      ]
+    },
+    {
+      "name": "Black with cyan bands",
+      "poses": [
+        {
+          "pose": "open",
+          "sourceRegion": [
+            19,
+            717,
+            420,
+            356
+          ],
+          "runtime": "../../../res/drawable-nodpi/butterfly10_open.png",
+          "size": [
+            126,
+            103
+          ],
+          "sha256": "f47110ee8a5caf786d551e6350fa794dae5280c83119939b41aecc931f14ce55"
+        },
+        {
+          "pose": "closed",
+          "sourceRegion": [
+            482,
+            717,
+            150,
+            356
+          ],
+          "runtime": "../../../res/drawable-nodpi/butterfly10_closed.png",
+          "size": [
+            75,
+            103
+          ],
+          "sha256": "15f3d693117eae9ea2c3ac8480f565fb589174f18cfe051fe78ba018b8d0279b"
+        }
+      ]
+    },
+    {
+      "name": "Honey-gold tiger",
+      "poses": [
+        {
+          "pose": "open",
+          "sourceRegion": [
+            730,
+            717,
+            420,
+            356
+          ],
+          "runtime": "../../../res/drawable-nodpi/butterfly11_open.png",
+          "size": [
+            126,
+            103
+          ],
+          "sha256": "49bfc91a262443a806c58b46c6641acc1dd30d772ed54ce9e22bd425cb727c25"
+        },
+        {
+          "pose": "closed",
+          "sourceRegion": [
+            1206,
+            717,
+            150,
+            356
+          ],
+          "runtime": "../../../res/drawable-nodpi/butterfly11_closed.png",
+          "size": [
+            75,
+            103
+          ],
+          "sha256": "53acae937e177187d27ce9d607a18da89651eba036aadc6f8813dd6c2a2a7dc9"
+        }
+      ]
+    }
+  ]
+}

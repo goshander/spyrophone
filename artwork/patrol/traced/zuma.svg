@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="202" height="202" viewBox="0 0 202 202">
+ <title>Zuma coloring portrait</title>
+ <rect width="202" height="202" fill="white"/>
+ <g fill="white" stroke="black" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M27 187 Q31 169 53 162 L76 153 H126 L151 161 Q172 167 177 187 Q148 194 102 193 Q54 194 27 187 Z" fill="white"/>
+    <path d="M43 189 Q47 170 61 162 L79 158 L86 174 L86 193 M160 190 Q155 170 142 162 L124 158 L116 174 L116 193" fill="none"/>
+    <path d="M67 154 Q99 164 135 154 L138 170 Q105 184 64 169 Z" fill="white"/>
+    <g transform="translate(102 180)" stroke-width="2.2">
+     <path d="M-11-8 Q-7-12 0-12 Q7-12 11-8 L9 2 Q6 8 0 11 Q-6 8-9 2 Z"/>
+     <g stroke-width="1.55"><circle cy="-5.5" r="2"/><path d="M0-3 V7 M-4-1 H4 M-6 2 Q-5 7 0 7 Q5 7 6 2 M-6 2 L-7 4 M6 2 L7 4" fill="none"/></g>
+    </g>
+    <path d="M48 58 Q24 66 21 91 Q14 120 22 139 Q29 156 44 143 Q55 126 57 99 Z" fill="white"/>
+    <path d="M152 57 Q178 71 183 97 Q189 119 179 141 Q170 158 156 145 Q144 126 143 99 Z" fill="white"/>
+    <path d="M38 81 Q28 100 29 127 Q32 139 40 133 L47 105 Z" fill="white"/>
+    <path d="M164 81 Q178 102 174 131 Q170 143 162 132 L154 105 Z" fill="white"/>
+    <path d="M43 81 Q52 53 97 54 Q145 55 158 82 Q165 105 156 133 Q150 166 105 172 Q65 170 50 150 Q37 135 38 111 Z" fill="white"/>
+    <path d="M54 120 Q62 108 78 110 Q90 114 100 116 Q109 112 121 109 Q147 110 155 132 Q146 168 105 172 Q65 171 50 149 Q41 137 54 120 Z" fill="white"/>
+
+    <path d="M59 77 Q72 72 84 77" fill="none" stroke-width="2.5"/>
+    <ellipse cx="72" cy="97" rx="14" ry="16" fill="white"/>
+    <ellipse cx="74" cy="100" rx="7.9799999999999995" ry="10.4" fill="white" stroke-width="2"/>
+    <ellipse cx="74" cy="101" rx="4.34" ry="7.04" fill="black" stroke-width="1.3"/>
+    <ellipse cx="72" cy="98" rx="2.1" ry="2.4" fill="white" stroke="none"/>
+    <ellipse cx="76" cy="104" rx="1.05" ry="1.15" fill="white" stroke="none"/>
+    <path d="M117 77 Q130 72 142 77" fill="none" stroke-width="2.5"/>
+    <ellipse cx="130" cy="97" rx="14" ry="16" fill="white"/>
+    <ellipse cx="128" cy="100" rx="7.9799999999999995" ry="10.4" fill="white" stroke-width="2"/>
+    <ellipse cx="128" cy="101" rx="4.34" ry="7.04" fill="black" stroke-width="1.3"/>
+    <ellipse cx="126" cy="98" rx="2.1" ry="2.4" fill="white" stroke="none"/>
+    <ellipse cx="130" cy="104" rx="1.05" ry="1.15" fill="white" stroke="none"/>
+    <path d="M88 117 Q100 107 113 116 Q116 120 110 126 Q100 136 90 127 Q85 123 88 117 Z" fill="black"/>
+    <ellipse cx="96" cy="116" rx="4" ry="1.6" fill="white" stroke="none"/>
+    <path d="M100 130 Q101 140 102 142" fill="none"/>
+    <path d="M80 140 Q102 151 125 138 Q124 153 113 158 Q94 166 80 140 Z" fill="white"/>
+    <path d="M38 94 L37 66 Q39 38 66 27 Q82 18 105 20 Q137 19 153 38 Q169 57 165 86 L162 107 Q156 118 149 108 L146 78 Q133 67 105 67 Q74 67 56 76 L51 110 Q43 120 38 109 Z" fill="white"/>
+    <path d="M60 56 Q66 50 74 52 Q76 55 72 58 L62 61 Q58 60 60 56 Z" fill="white"/>
+    <path d="M127 53 Q134 51 140 57 Q143 62 138 62 L129 59 Q125 57 127 53 Z" fill="white"/>
+    <g transform="translate(102 43) scale(1.05)" stroke-width="2.2">
+     <path d="M-11-8 Q-7-12 0-12 Q7-12 11-8 L9 2 Q6 8 0 11 Q-6 8-9 2 Z"/>
+     <g stroke-width="1.55"><path d="M-5 3 Q-4 0 0-1 Q4 0 5 3 Q5 6 2 5 Q0 4-2 5 Q-5 6-5 3 Z"/><circle cx="-5.5" cy="-2" r="1.15"/><circle cx="-1.8" cy="-5" r="1.25"/><circle cx="2.1" cy="-5" r="1.25"/><circle cx="5.6" cy="-2" r="1.15"/></g>
+    </g>
+ </g>
+</svg>

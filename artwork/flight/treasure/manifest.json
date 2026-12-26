@@ -1,0 +1,133 @@
+{
+  "generator": "OpenAI built-in ImageGen",
+  "source": "original.png",
+  "sourceSize": [
+    1774,
+    887
+  ],
+  "sourceSha256": "83493207891c816200d3c2aec9f36695ffd37f8131750d61a607341f52e84a02",
+  "sourceImageReferences": [],
+  "localStyleInspection": [
+    "sky.png",
+    "day_sky.png",
+    "night_sky.png",
+    "spyro_up.png"
+  ],
+  "prompt": "Use case: stylized-concept. Design a genuinely transparent RGBA sprite atlas for a polished bright hand-painted magical fantasy children's flight game. Exactly SEVEN isolated original objects in a regular 4-column by 2-row grid, each centered with at least 30px of untouched transparent gutters around every object. Upper row, left to right: one red ruby, one emerald-green jewel, one sapphire-blue jewel, and one warm golden yellow jewel. Each is a single upright symmetrically lozenge-shaped crystal with the same silhouette and visual size, crisply cut broad color facets, dark narrow rich-color outlines and clean pale specular facet highlights which will read when reduced to 30x30px. Flat-on or mildly three-dimensional display angle. Emphasize big vivid color areas and four distinct colors. Lower row column 1 and 2: two different small wide puffs of magical rose and lavender clouds, cottony clean clustered silhouette, soft lilac undersides, dimensions about 2.8x wider than height, nobody on them, no symbols, no additional floating objects. Lower row column 3: one original almost circular golden magical flying gateway, made from a slender gleaming braided gold rim embellished with a few bright gold and pale yellow stars at cardinal angles, empty large open circular center occupying at least 60% of diameter. The opening must be completely alpha-transparent, exactly like the exterior background, with no sparks, reflections, tinted pixels, fills, haze, clouds or glow inside it. Lower row column 4 is completely empty blank transparency. High-quality cartoon game art, chosen to sit on sapphire or cyan skies and against richly shaded purple fantasy art. Absolutely no characters, legs, hands, labels, font, numerals, brand imagery, pixelation, etched surface noise, borders, rectangular panels, backplates, checkerboard, framing, shadows outside shapes, or extraneous floating sparks. Crisp painted sculpted shading with friendly readable shapes.",
+  "export": "Crop the seven atlas regions. Remap alpha with an 18% black point to remove stray faint pixels, trim to the alpha extent, downsample using Lanczos and export 8-bit RGBA PNG. Each jewel has 22×30 px artwork centered inside 32×32 px. Clouds fill their 68×28 px canvases. Gate art is proportionally fit to 100×100 px and centered inside 104×104 px.",
+  "inspection": "Inspected the seven final sprites together with the flight character at 1:1 on all three 240px backgrounds. The nearest nontransparent gate pixel is 27.5 px from the exact center of the sprite, leaving a fully transparent opening.",
+  "assets": [
+    {
+      "name": "jewel0",
+      "description": "Ruby red",
+      "sourceRegion": [
+        0,
+        0,
+        444,
+        443
+      ],
+      "runtime": "../../../res/drawable-nodpi/jewel0.png",
+      "runtimeSize": [
+        32,
+        32
+      ],
+      "runtimeSha256": "31eabff5b7e2ec21df1189edb6580e6d22338a3ef26f4643cbdddc3eeac6d696"
+    },
+    {
+      "name": "jewel1",
+      "description": "Emerald green",
+      "sourceRegion": [
+        444,
+        0,
+        443,
+        443
+      ],
+      "runtime": "../../../res/drawable-nodpi/jewel1.png",
+      "runtimeSize": [
+        32,
+        32
+      ],
+      "runtimeSha256": "5031725a3c0200f0d82a9f7fb82daa61733a610ffdaca90bb1055a8297c8613c"
+    },
+    {
+      "name": "jewel2",
+      "description": "Sapphire blue",
+      "sourceRegion": [
+        887,
+        0,
+        443,
+        443
+      ],
+      "runtime": "../../../res/drawable-nodpi/jewel2.png",
+      "runtimeSize": [
+        32,
+        32
+      ],
+      "runtimeSha256": "d8fa4f2140d359313cb60dd0325718e73ea38cb3a3d0b6f6b6292fc67b0bb3aa"
+    },
+    {
+      "name": "jewel3",
+      "description": "Golden yellow",
+      "sourceRegion": [
+        1330,
+        0,
+        444,
+        443
+      ],
+      "runtime": "../../../res/drawable-nodpi/jewel3.png",
+      "runtimeSize": [
+        32,
+        32
+      ],
+      "runtimeSha256": "a85ffa75fd7a6403d0267fddee91be9e74ef89d3e3aa84e1a2438f59cdadeded"
+    },
+    {
+      "name": "cloud0",
+      "description": "Pink cloud",
+      "sourceRegion": [
+        0,
+        443,
+        444,
+        444
+      ],
+      "runtime": "../../../res/drawable-nodpi/cloud0.png",
+      "runtimeSize": [
+        68,
+        28
+      ],
+      "runtimeSha256": "561aa0a9ec3851836d4bbf07391282970b8ecf2d3d7b56ddbdd934f37739380d"
+    },
+    {
+      "name": "cloud1",
+      "description": "Lavender cloud",
+      "sourceRegion": [
+        444,
+        443,
+        443,
+        444
+      ],
+      "runtime": "../../../res/drawable-nodpi/cloud1.png",
+      "runtimeSize": [
+        68,
+        28
+      ],
+      "runtimeSha256": "2932f04b5374cf1301a3092cc4dc8f0eb4faefdb75a68af8102965aea1894af0"
+    },
+    {
+      "name": "gate",
+      "description": "Golden four-star gate",
+      "sourceRegion": [
+        887,
+        443,
+        443,
+        444
+      ],
+      "runtime": "../../../res/drawable-nodpi/gate.png",
+      "runtimeSize": [
+        104,
+        104
+      ],
+      "runtimeSha256": "60ad60a21e74e27eaca4b4b6af1b46df7ff12e68ed2e8ff4afe7186748ac42d2"
+    }
+  ]
+}

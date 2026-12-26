@@ -1,0 +1,72 @@
+{
+  "generator": "OpenAI built-in ImageGen",
+  "sourceImageReferences": [],
+  "sourceSize": [
+    2172,
+    724
+  ],
+  "runtimeSize": [
+    720,
+    276
+  ],
+  "runtimeFormat": "PNG, 8 bits per channel, RGB truecolor, opaque",
+  "export": "Run export.sh to resize each panorama to 720 x 240 with a Lanczos filter. Retain the upper 126 rows including all landmarks. Extend only the lower ground to 150 rows for passengers and tracks. Use 8-bit RGB.",
+  "inspection": "The original 240 x 224 route crops were reviewed before expanding the foreground. See the latest trip captures in evidence for the 240 x 276 gameplay compositions.",
+  "assets": [
+    {
+      "route": 0,
+      "theme": "Spring countryside",
+      "source": "scene0-original.png",
+      "sourceSha256": "2841cab71a886f5bff65ac3e4105f68487729f83bd52460f66318421d2963423",
+      "runtime": "../../../res/drawable-nodpi/scene0.png",
+      "runtimeSha256": "2ea650554e3cd56e0a59368c7b1ea4f638b73e2019780ff53366668b06523b32",
+      "prompt": "Use case: stylized-concept. A production game background for a preschool train ride on a 240px-wide screen, ultra-wide 3:1 panoramic artwork. One continuous side-on view with distinct scenic landmarks visible in all three successive one-screen widths as the player scrolls horizontally. Spring countryside. At left a blooming grove with rounded green hills and patches of pink flowers; centrally a sparkling blue stream winding in the distance from between the hills; at right distant flowering banks and hills with another clean overlap. Grass foreground. Style: professionally polished, smooth rounded colorful 3D CGI like a friendly original preschool train cartoon, beautiful atmospheric perspective and soft lighting, readable big silhouettes, absolutely no pixel art or blocks. Layout is critical: horizon at about 30% from the top, landmarks entirely within the upper 52% of the frame with sky clearly visible; the entire lower 48% is unbroken flat and gently textured foreground with low contrast and no large elements, reserved for trains and tracks to be added later. Fill the image with artwork, no masks, framing, panels, bars or white margins. No tracks, trains, stations, people, letters, labels, logos or watermark."
+    },
+    {
+      "route": 1,
+      "theme": "Autumn orchard",
+      "source": "scene1-original.png",
+      "sourceSha256": "57c580b2cfc8b937d4d598f1a3d0b6bcdd5059a609761889ed1a101e51dbfbb9",
+      "runtime": "../../../res/drawable-nodpi/scene1.png",
+      "runtimeSha256": "67e977e547deb36c85f3066a2f149aa6255066156cfff542cec1621e38c9092b",
+      "prompt": "Use case: stylized-concept. A production game background for a preschool train ride on a 240px-wide screen, ultra-wide 3:1 panoramic artwork. One continuous side-on view with distinct scenic landmarks visible in all three successive one-screen widths as the player scrolls horizontally. Golden autumn countryside. At left, brightly colored orange woodland; centrally, a charming orchard with short round trees full of red apples; at right, golden hills and a second distant orchard. A handful of falling leaves above the foreground. Honey-gold grass foreground. Style: professionally polished, smooth rounded colorful 3D CGI like a friendly original preschool train cartoon, beautiful atmospheric perspective and soft lighting, readable big silhouettes, absolutely no pixel art or blocks. Layout is critical: horizon at about 30% from the top, landmarks entirely within the upper 52% of the frame with sky clearly visible; the entire lower 48% is unbroken flat and gently textured foreground with low contrast and no large elements, reserved for trains and tracks to be added later. Fill the image with artwork, no masks, framing, panels, bars or white margins. No tracks, trains, stations, people, letters, labels, logos or watermark."
+    },
+    {
+      "route": 2,
+      "theme": "Night mountains",
+      "source": "scene2-original.png",
+      "sourceSha256": "3632214aa407dcdcdda9c78a148f41f8a9f5435fbbe7506bbff8c502e8fe7206",
+      "runtime": "../../../res/drawable-nodpi/scene2.png",
+      "runtimeSha256": "8e6cf6db6dd504c0a22ac573dd4f6c52e4d3f93573114eb0f62ba26d8acc27fd",
+      "prompt": "Use case: stylized-concept. A production game background for a preschool train ride on a 240px-wide screen, ultra-wide 3:1 panoramic artwork. One continuous side-on view with distinct scenic landmarks visible in all three successive one-screen widths as the player scrolls horizontally. Long nighttime mountain journey past distant villages. At left slate-blue alpine peaks and scattered warm cottage windows; centrally a bright crescent moon and a few clear stars above a small warm mountain village; at right more purple mountains and another small cluster of warmly lit cottages. Clear and inviting blues and lavender, with a quiet blue-green moonlit meadow foreground. Style: professionally polished, smooth rounded colorful 3D CGI like a friendly original preschool train cartoon, beautiful atmospheric perspective and soft lighting, readable big silhouettes, absolutely no pixel art or blocks. Layout is critical: horizon at about 30% from the top, landmarks entirely within the upper 52% of the frame with sky clearly visible; the entire lower 48% is unbroken flat and gently textured foreground with low contrast and no large elements, reserved for trains and tracks to be added later. Fill the image with artwork, no masks, framing, panels, bars or white margins. No tracks, trains, stations, people, letters, labels, logos or watermark."
+    },
+    {
+      "route": 3,
+      "theme": "Winter cottages",
+      "source": "scene3-original.png",
+      "sourceSha256": "55169c3ca2cbafb0c1fbf142b014cccb79506797b6d9970f3deb73fc7da01430",
+      "runtime": "../../../res/drawable-nodpi/scene3.png",
+      "runtimeSha256": "55e645b4836d89eef2ad3817b5ac571f945cae156829099c9b00e4c72f6fc657",
+      "prompt": "Use case: stylized-concept. A production game background for a preschool train ride on a 240px-wide screen, ultra-wide 3:1 panoramic artwork. One continuous side-on view with distinct scenic landmarks visible in all three successive one-screen widths as the player scrolls horizontally. Snowy winter in soft sunny daylight. At left stand snow-laden evergreen trees and gentle alpine slopes; centrally, a tiny row of colorfully roofed cottages with dusted trim; at right, a pine grove against receding white and pale blue hills. Quiet snowfield foreground. Style: professionally polished, smooth rounded colorful 3D CGI like a friendly original preschool train cartoon, beautiful atmospheric perspective and soft lighting, readable big silhouettes, absolutely no pixel art or blocks. Layout is critical: horizon at about 30% from the top, landmarks entirely within the upper 52% of the frame with sky clearly visible; the entire lower 48% is unbroken flat and gently textured foreground with low contrast and no large elements, reserved for trains and tracks to be added later. Fill the image with artwork, no masks, framing, panels, bars or white margins. No tracks, trains, stations, people, letters, labels, logos or watermark."
+    },
+    {
+      "route": 4,
+      "theme": "Seaside",
+      "source": "scene4-original.png",
+      "sourceSha256": "92cff8969b3e7f4e4dbe5f755107f2475fcd51f3176f786cd8eed970ebedb974",
+      "runtime": "../../../res/drawable-nodpi/scene4.png",
+      "runtimeSha256": "2eea1bc5803bf3c9abee917f69d7c1cf0b5e149cfa538bbe837dd9047dc7b82b",
+      "prompt": "Use case: stylized-concept. A production game background for a preschool train ride on a 240px-wide screen, ultra-wide 3:1 panoramic artwork. One continuous side-on view with distinct scenic landmarks visible in all three successive one-screen widths as the player scrolls horizontally. Long seaside journey on a bright day. At left a chalk promontory with short soft grass on top and glimmering azure ocean behind it; centrally an unobstructed view of water and a single small sailboat; at right a distant cute red-and-white lighthouse on a rocky far headland, centered around 82 percent width. Foreground is a low, gently textured sandy coastal meadow with sparse tiny tufts. Style: professionally polished, smooth rounded colorful 3D CGI like a friendly original preschool train cartoon, beautiful atmospheric perspective and soft lighting, readable big silhouettes, absolutely no pixel art or blocks. Layout is critical: horizon at about 30% from the top, landmarks entirely within the upper 52% of the frame with sky clearly visible; the entire lower 48% is unbroken flat and gently textured foreground with low contrast and no large elements, reserved for trains and tracks to be added later. Fill the image with artwork, no masks, framing, panels, bars or white margins. No tracks, trains, stations, people, letters, labels, logos or watermark.",
+      "landmarks": {
+        "lighthouseLantern": {
+          "x": 591,
+          "y": 47
+        },
+        "sailboat": {
+          "x": 330,
+          "y": 84
+        }
+      }
+    }
+  ]
+}

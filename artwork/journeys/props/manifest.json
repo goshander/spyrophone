@@ -1,0 +1,105 @@
+{
+  "generator": "OpenAI built-in ImageGen",
+  "source": "original.png",
+  "sourceSize": [
+    1536,
+    1024
+  ],
+  "sourceSha256": "4e07374246c865ca06a8e1bd011da14250a4bd51c516a670954ad6abb2117073",
+  "sourceImageReferences": [],
+  "prompt": "Use case: stylized-concept. A production sprite atlas for a polished preschool train cartoon with softly rounded colorful 3D CGI game assets. Six separate single objects on a genuinely transparent background, laid out on an EXACT 3-column by 2-row regular grid, each centered in its own cell with huge untouched transparent gutters. Top row left: cheerful little blue whale emerging from the ocean in strict side view facing right, small clean visible spout overhead, tiny cyan ripple directly attached at base, wide expressive sprite silhouette. Top row middle: white and gray flying seagull whose wings are raised above its fuselage; top row right: the very same seagull at the same scale, side view facing right, wings dropped below the body instead. Both birds have exactly the same head, feet, tail and body position relative to the center of the grid cell; preserve exact y-coordinate of torso. Use a simple white torso, silver-gray large wings and dark wing tips, one small golden beak. Bottom row left: upright vivid red and yellow hot-air balloon with an obvious little basket below, no lettering. Bottom row center: upright friendly smiling three-snowball snowman wearing a vivid teal scarf and a short blue hat, waving one little stick arm. Bottom row right: only a golden-orange maple leaf with bold five-point silhouette, with stem and warm gold veins. Style: softly shaded high quality original animated toy-like cartoon, clear recognizable color blocks and readable clean silhouettes for display sizes from 15 to 50 pixels. All objects must be individually transparent with no backdrop, contact shadow, terrain, panels, outlines, labels, texture bleeding, logo, words, or frame. No pixel art, no gradients outside the object silhouettes. Center each object in exact cell centers at x=16.7%, 50%, 83.3% and y=25%, 75%. Preserve big spacing between elements.",
+  "export": "Crop the six atlas regions. Remap alpha with a 12% black point, trim the four individual props to their alpha extents, and downsample with Lanczos. Keep both bird canvases on the same anatomical eye anchor near x21 y6 after scaling to 26×14. Export 8-bit RGBA PNG.",
+  "inspection": "Inspected all six sprites at 1:1 over sky color and verified 8-bit RGBA dimensions and checksums.",
+  "assets": [
+    {
+      "name": "sea_whale",
+      "sourceRegion": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "runtime": "../../../res/drawable-nodpi/sea_whale.png",
+      "runtimeSize": [
+        39,
+        34
+      ],
+      "runtimeSha256": "8cb2a35a88af90db59d463a6130e814ceb3ccd5b62abcca6ba96e41925690775"
+    },
+    {
+      "name": "gull_up",
+      "sourceRegion": [
+        579,
+        56,
+        370,
+        430
+      ],
+      "runtime": "../../../res/drawable-nodpi/gull_up.png",
+      "runtimeSize": [
+        26,
+        14
+      ],
+      "runtimeSha256": "16a7519bafe4ea4911bdfccb551db014557194510c92478779168fd12865ae94"
+    },
+    {
+      "name": "gull_down",
+      "sourceRegion": [
+        1095,
+        54,
+        370,
+        430
+      ],
+      "runtime": "../../../res/drawable-nodpi/gull_down.png",
+      "runtimeSize": [
+        26,
+        14
+      ],
+      "runtimeSha256": "a70977e83cda27e3e4fd3795748ea787ece34cf7a5beb217a7c3cfe95ebc2f42"
+    },
+    {
+      "name": "balloon",
+      "sourceRegion": [
+        0,
+        512,
+        512,
+        512
+      ],
+      "runtime": "../../../res/drawable-nodpi/balloon.png",
+      "runtimeSize": [
+        29,
+        40
+      ],
+      "runtimeSha256": "273fc42a2b4c527a25b4f5405dfd7f0d0a4580633ae706c19deed1b5e14438e5"
+    },
+    {
+      "name": "snow_friend",
+      "sourceRegion": [
+        512,
+        512,
+        512,
+        512
+      ],
+      "runtime": "../../../res/drawable-nodpi/snow_friend.png",
+      "runtimeSize": [
+        31,
+        40
+      ],
+      "runtimeSha256": "a6677fe5286e324abe77ed7292bae38e8842d7147af4935465acfa3f70e7a0fc"
+    },
+    {
+      "name": "leaf",
+      "sourceRegion": [
+        1024,
+        512,
+        512,
+        512
+      ],
+      "runtime": "../../../res/drawable-nodpi/leaf.png",
+      "runtimeSize": [
+        17,
+        17
+      ],
+      "runtimeSha256": "88f91284556ba7b19c0aad3615ff3765de85b2e780cbe93011b1bf0b50e27d0e"
+    }
+  ]
+}

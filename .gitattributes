@@ -1,0 +1,9 @@
+* text=auto
+*.sh text eol=lf
+*.png binary
+*.ttf binary
+*.wav binary
+*.m4a binary
+*.ogg binary
+OFL.txt -text -whitespace
+credits/licenses-effects/interface-sounds-License.txt -text -whitespace

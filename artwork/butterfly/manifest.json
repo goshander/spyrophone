@@ -1,0 +1,153 @@
+{
+  "generator": "OpenAI built-in ImageGen",
+  "source": "original.png",
+  "sourceSize": [
+    1448,
+    1086
+  ],
+  "sourceSha256": "a618e044399d59958b95ba0c332236fab27f7a104f43d6adc8e600a39329a2f5",
+  "sourceImageReferences": [],
+  "prompt": "Asset type: transparent game animation asset sheet for a preschool mobile game. Create twelve little stylized, richly colored smooth 3D CGI butterfly sprites in a strict clean 4-column by 3-row sprite grid, same-size cells, each sprite visibly isolated in its cell by generous transparency. In every row, column 1 and column 2 are the same butterfly in two wing poses, and column 3 and column 4 are another different butterfly in two poses. Thus six paired butterflies: row one orange monarch, sky blue morpho; row two pink and lilac swallowtail, yellow lemon wings with red tips; row three mint green with bright teal eyespots, deep violet with coral and lilac spots. All face vertically up in an overhead dorsal view with small body, twin cute antennae and clean detailed duotone wings, soft edges and friendly lively forms. Within EVERY pair, the first pose shows fully spread wings, and exactly the same design in the second pose per pair shows both wings angled upward on the same axis toward each other, visually narrowing the translucent-free wing silhouette to about 40 percent of its open width, without changing body position or vertical size. Each pair uses a perfectly stable center and direction. No wing shadows beyond the sprite. Transparent background, real alpha, no plain backplate, no connected objects, no gridlines, no text, no humans, no branding, no pixelation. Aim for highly readable simple shading, robust color blocking and clear silhouettes at a small size.",
+  "export": "Crop at each wing-root anchor, 420×344 px open and 250×344 px closed. Clean faint alpha speckles using a 10% black point, resample to 30% with Lanczos, export 8-bit RGBA PNG. No hand-painted wing texture.",
+  "inspection": "Inspected all six butterfly pairs over pale meadow color at the target scale, with distinct palettes and unclipped silhouettes.",
+  "species": [
+    {
+      "theme": "Orange monarch",
+      "poses": [
+        {
+          "pose": "open",
+          "sourceWingRoot": [
+            220,
+            207
+          ],
+          "runtime": "../../res/drawable-nodpi/butterfly0_open.png",
+          "runtimeSha256": "caae1ef8803ce17f3de54a9534f1e014a891027e4df8325082035d82789e27aa"
+        },
+        {
+          "pose": "closed",
+          "sourceWingRoot": [
+            578,
+            207
+          ],
+          "runtime": "../../res/drawable-nodpi/butterfly0_closed.png",
+          "runtimeSha256": "a3a465e67d4df226db92062fcd5c02ddc16cc9865ef53fdc96351b4a2e21b6a3"
+        }
+      ]
+    },
+    {
+      "theme": "Blue morpho",
+      "poses": [
+        {
+          "pose": "open",
+          "sourceWingRoot": [
+            940,
+            207
+          ],
+          "runtime": "../../res/drawable-nodpi/butterfly1_open.png",
+          "runtimeSha256": "6a751a18220c5c8ba53d19b0eac16410b1aa67cc2a0f171cc9cfe48997f74c70"
+        },
+        {
+          "pose": "closed",
+          "sourceWingRoot": [
+            1288,
+            207
+          ],
+          "runtime": "../../res/drawable-nodpi/butterfly1_closed.png",
+          "runtimeSha256": "38dc23ec39019ba55e36b6b78457408683a55b3887fbe513372781ad449a100b"
+        }
+      ]
+    },
+    {
+      "theme": "Pink and lilac swallowtail",
+      "poses": [
+        {
+          "pose": "open",
+          "sourceWingRoot": [
+            218,
+            530
+          ],
+          "runtime": "../../res/drawable-nodpi/butterfly2_open.png",
+          "runtimeSha256": "94cd7951d8ffc244532ce79cb3c1205ec6794dc2ec2bc8501b55390f092b540c"
+        },
+        {
+          "pose": "closed",
+          "sourceWingRoot": [
+            576,
+            530
+          ],
+          "runtime": "../../res/drawable-nodpi/butterfly2_closed.png",
+          "runtimeSha256": "7e9b45cd3a044007fbfee28f665702c948d158d5a6d3de3cec7ad22114b1cfee"
+        }
+      ]
+    },
+    {
+      "theme": "Yellow with red tips",
+      "poses": [
+        {
+          "pose": "open",
+          "sourceWingRoot": [
+            940,
+            530
+          ],
+          "runtime": "../../res/drawable-nodpi/butterfly3_open.png",
+          "runtimeSha256": "082dff3f23dd803fd63931b703be15210b5384b7bc52b9dd424c31b3e9ff3cb1"
+        },
+        {
+          "pose": "closed",
+          "sourceWingRoot": [
+            1288,
+            530
+          ],
+          "runtime": "../../res/drawable-nodpi/butterfly3_closed.png",
+          "runtimeSha256": "c42ed386a6a7c5c5bfac9bdc0a9e7fb89780a86d80a267b78b4d529e5fb4aa28"
+        }
+      ]
+    },
+    {
+      "theme": "Mint with teal eyespots",
+      "poses": [
+        {
+          "pose": "open",
+          "sourceWingRoot": [
+            220,
+            893
+          ],
+          "runtime": "../../res/drawable-nodpi/butterfly4_open.png",
+          "runtimeSha256": "09a4211c0f33dff6b3eb13e3a1f660c3edc7d70aec4362beb6c5fe7f7ba46cd2"
+        },
+        {
+          "pose": "closed",
+          "sourceWingRoot": [
+            577,
+            893
+          ],
+          "runtime": "../../res/drawable-nodpi/butterfly4_closed.png",
+          "runtimeSha256": "18bdc361ace7ac186c237c8502e1c819e03af872e01ac4e8ac93822f4e552ade"
+        }
+      ]
+    },
+    {
+      "theme": "Violet with coral spots",
+      "poses": [
+        {
+          "pose": "open",
+          "sourceWingRoot": [
+            942,
+            893
+          ],
+          "runtime": "../../res/drawable-nodpi/butterfly5_open.png",
+          "runtimeSha256": "6b02bc25f23c0be4efc723c7f5b787a31b946bbfa4708049d5c17095a8760364"
+        },
+        {
+          "pose": "closed",
+          "sourceWingRoot": [
+            1288,
+            893
+          ],
+          "runtime": "../../res/drawable-nodpi/butterfly5_closed.png",
+          "runtimeSha256": "374e1c604a1b1241e4095f31d154cfd715a582f9d25606a20054df6bce3d44ba"
+        }
+      ]
+    }
+  ]
+}
