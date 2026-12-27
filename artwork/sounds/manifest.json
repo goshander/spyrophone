@@ -680,5 +680,82 @@
     "durationMs": 1497,
     "rmsDb": -26.02,
     "peakDb": -9.9
+  },
+  "horn_freight": {
+    "seconds": 4.5,
+    "caption": {
+      "description": "Isolated sound effect, close microphone, clear studio quality. A loud powerful diesel FREIGHT TRAIN HORN, huge warm bass brassy multiple air horns blasting BWWAAAAAA across a rail yard. One second blast then a brief pause then a second long blast. The big train horn dominates the entire recording. Horn audible from the beginning. No talking or music."
+    },
+    "sourceSha256": "dc95c5a3c2f03d9ecd4a4d09724b4692ad01fe454624c98d2ec23349acbc9803",
+    "outputSha256": "ca040fbc0c7490634420504b5904fcabf87ce805b1b646b107bf68e2ec23fb51",
+    "durationMs": 1006,
+    "rmsDb": -24.0,
+    "peakDb": -11.11
+  },
+  "horn_shunter": {
+    "caption": {
+      "description": "A stocky yellow shunting locomotive sounds two widely separated short mid-low railway air horn bursts, boop ... BOOP. Sturdy reedy timbre, second honk a bit longer. Warm friendly yard engine signal. Isolated professional sound effect in a quiet open meadow, friendly for young children. Start after 0.06 seconds, leave the last 0.22 seconds quiet for natural decay. Clear single source. No music, speech, bells, ambience or rail clatter."
+    },
+    "seconds": 1.6,
+    "sourceSha256": "24b98b36c16ad0e5b93b3c3f6b5a3da207413547ae0285fc4dd45870252f2a24",
+    "outputSha256": "38e8b78281f087836d85ce6ed81b9e255d6cc335f963d63e34f91a7327b00551",
+    "durationMs": 1363,
+    "rmsDb": -24.0,
+    "peakDb": -12.4
+  },
+  "horn_work": {
+    "caption": {
+      "description": "Small friendly rail maintenance engine gives two very short, punchy, cheerful pneumatic horn toots. Modest nasal midrange with a little puff of air after the second toot, like a small service truck on the railway. Isolated professional sound effect in a quiet open meadow, friendly for young children. Start after 0.06 seconds, leave the last 0.22 seconds quiet for natural decay. Clear single source. No music, speech, bells, ambience or rail clatter."
+    },
+    "seconds": 1.4,
+    "sourceSha256": "70f60cfb298acda4c986e0632b8549c934c810d9e80ad9f9655d348d8a029e47",
+    "outputSha256": "453022b109dc6f4b1dbb3a2d1d8161fc1d5d44b5503e946802a8fa53fb604d1d",
+    "durationMs": 1363,
+    "rmsDb": -24.0,
+    "peakDb": -15.19
+  },
+  "horn_express": {
+    "seconds": 4.5,
+    "caption": {
+      "description": "Isolated sound effect, close microphone, clear studio quality. A high speed passenger express train blowing its loud double electric railway horn as it rushes past. A sharp clean high train horn tone, then a second longer one, bending down with an unmistakable fast Doppler pitch sweep. Horn audible from the beginning. No talking or music."
+    },
+    "sourceSha256": "9524acea3c7622574e2e4a960ab34d787e943f075d753aa4325b3953f4fc04dc",
+    "outputSha256": "db05f158c295e3045aa0fb3c0f303cf24a0363e43bdfa1ec5234cff94567fc15",
+    "durationMs": 1851,
+    "rmsDb": -24.0,
+    "peakDb": -11.94
+  },
+  "horn_pink": {
+    "caption": {
+      "description": "A cheerful little pink passenger train gives a light and bright twin pip-pip greeting on its charming miniature pneumatic train whistle, second toot higher and sweeter with a hint of air. Compact and friendly. Isolated professional sound effect in a quiet open meadow, friendly for young children. Start after 0.06 seconds, leave the last 0.22 seconds quiet for natural decay. Clear single source. No music, speech, bells, ambience or rail clatter."
+    },
+    "seconds": 1.6,
+    "sourceSha256": "9bfaea3414909ab7050ba9f9db0a738cb43c8570fb3fe489ecad4565e2ce8187",
+    "outputSha256": "acc8312d75f94c826e13a0efb38f8bbb6906d67b2c0422408ad1366aac46479f",
+    "durationMs": 1231,
+    "rmsDb": -24.0,
+    "peakDb": -15.09
+  },
+  "horn_commuter": {
+    "seconds": 4.5,
+    "caption": {
+      "description": "Isolated sound effect, close microphone, clear studio quality. Close up, a regional passenger train blows its loud melodious two-tone European railway air horn. First one clear long mid pitch, then quickly a second one lower. Incoming commuter train signal followed by the natural decay. Horn audible from the beginning. No talking or music."
+    },
+    "sourceSha256": "140c8482704ef7aec5a500a3ec39817b8753ee606bf58fb94288f071edb9ab60",
+    "outputSha256": "6384a2e2afbcf9e8750dbd6b567e2ff3e70bbd709e2a7e3f93f31a2fe3055c32",
+    "durationMs": 1501,
+    "rmsDb": -24.0,
+    "peakDb": -10.84
+  },
+  "horn_steam": {
+    "seconds": 4.5,
+    "caption": {
+      "description": "Isolated sound effect, close microphone, clear studio quality. Loud old-fashioned STEAM TRAIN WHISTLE sounding WOOOO-WOOOO with a big breathy chord of stacked steam pipes. Classic train steam whistle blows twice in quick succession, the first is long and airy, the second is short with a hiss at the end. Horn audible from the beginning. No talking or music."
+    },
+    "sourceSha256": "c269736d6dd5307a1cb5cce94502eba70bf05fc4a765cfeda1c290af694ba5f0",
+    "outputSha256": "cee00ab9ad191a137507f72be49d736102a94da06a99afadc5d7f5f1ab6d4f21",
+    "durationMs": 1950,
+    "rmsDb": -24.0,
+    "peakDb": -14.5
   }
 }

@@ -12,8 +12,8 @@ if [ "$fingerprint" != "$expected" ]; then
 fi
 printf '%s\n' "$signature" | grep -Fq 'Verified using v1 scheme (JAR signing): true'
 info=$(aapt dump badging "$apk")
-if ! printf '%s\n' "$info" | grep -Fq "package: name='local.kids' versionCode='3' versionName='3.0' "; then
-    echo "Expected the production Spyrophone 3.0 package" >&2
+if ! printf '%s\n' "$info" | grep -Fq "package: name='local.kids' versionCode='5' versionName='3.2' "; then
+    echo "Expected the production Spyrophone 3.2 package" >&2
     exit 1
 fi
 printf '%s\n' "$info" | grep -Fxq "sdkVersion:'10'"
@@ -24,4 +24,4 @@ if printf '%s\n' "$manifest" | grep -Fq 'E: uses-permission'; then
     echo "Unexpected Android permission in release" >&2
     exit 1
 fi
-printf '%s\n' "Verified Spyrophone 3.0 release identity, API 10 signature and permission-free Home manifest"
+printf '%s\n' "Verified Spyrophone 3.2 release identity, API 10 signature and permission-free Home manifest"

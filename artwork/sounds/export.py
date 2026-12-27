@@ -28,6 +28,13 @@ def export(name, data):
     assert peak > .001, name
     # preserve the onset of the sound and its natural quiet tail
     active = np.nonzero(np.abs(signal) > peak * .024)[0]
+    if name == 'horn_freight':
+        # use the first complete blast, before the locomotive repeats it
+        active = active[active < int(1.48 * rate)]
+    if name == 'horn_steam':
+        # retain the breathy whistle release on a short pass
+        signal = resample_poly(signal, 4, 5)
+        active = np.nonzero(np.abs(signal) > peak * .045)[0]
     start = max(0, active[0] - int(.014 * rate))
     limit = 1.07 if name.startswith('voice') else 1.95
     end = min(active[-1] + int(.065 * rate), start + int(limit * rate), len(signal))
@@ -42,7 +49,7 @@ def export(name, data):
         attenuation = np.maximum(1, envelope / (3.4 * rms)) ** -.58
         audio *= uniform_filter1d(attenuation, 81)
         rms = np.mean(audio ** 2) ** .5
-    target = -24 if name == 'toot' or name == 'voice27' else -22.5
+    target = -24 if name in ('toot', 'voice27') or name.startswith('horn_') else -22.5
     gain = min(10 ** (target / 20) / rms, .32 / np.max(np.abs(audio)))
     audio *= gain
     path = RUNTIME / (name + '.wav')

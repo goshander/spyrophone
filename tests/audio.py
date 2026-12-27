@@ -48,16 +48,25 @@ def read_effect(path):
 def check_effects():
     animals = [f"voice{i}" for i in range(36)]
     instruments = [f"instrument{i}" for i in range(24)]
+    visitors = [
+        "horn_freight", "horn_shunter", "horn_work", "horn_express",
+        "horn_pink", "horn_commuter", "horn_steam",
+    ]
     other = ["toot", "portal"]
-    effects = animals + instruments + other
+    effects = animals + instruments + visitors + other
     assert resources(SOUND_JAVA, "ANIMALS", "raw") == animals
     assert resources(SOUND_JAVA, "INSTRUMENTS", "raw") == instruments
+    assert resources(SOUND_JAVA, "VISITOR_HORNS", "raw") == visitors
     assert resources((ROOT / "PuzzleArt.java").read_text(), "ANIMALS", "drawable") == [
         f"animal{i}" for i in range(36)
     ]
     assert resources((ROOT / "Instruments.java").read_text(), "ART", "drawable") == instruments
     has_code(SOUND_JAVA, "effect(ANIMALS[index], .74f, 1f);")
     has_code(SOUND_JAVA, "effect(INSTRUMENTS[index], .62f, 1f);")
+    has_code(SOUND_JAVA, "effects = new SoundPool(1, AudioManager.STREAM_MUSIC, 0);")
+    has_code(SOUND_JAVA, "visitorEffects = new SoundPool(1, AudioManager.STREAM_MUSIC, 0);")
+    has_code(SOUND_JAVA, "visitorEffects.play(sample, .47f, .47f, 1, 0, 1f);")
+    has_code((ROOT / "Railway.java").read_text(), "Sound.visitor(trip.consist[0]);")
     has_code((ROOT / "Bonus.java").read_text(), "Sound.animal(target);")
     has_code((ROOT / "Instruments.java").read_text(), "Sound.instrument(index);")
     for effect, caller in [("toot", "Railway.java"), ("portal", "Flight.java")]:
@@ -70,6 +79,8 @@ def check_effects():
     assert {path.stem for path in (SOUNDS / "original").glob("*.wav")} == set(effects)
     source_hashes = set()
     output_hashes = set()
+    visitor_hold = re.search(r"\bVISITOR_HOLD_MS\s*=\s*(\d+);", SOUND_JAVA)
+    assert visitor_hold
     for name in effects:
         entry = manifest[name]
         for field in ("caption", "seconds"):
@@ -84,6 +95,8 @@ def check_effects():
         duration, rms, peak = read_effect(output)
         maximum = 1070.5 if name in animals else 1950.5
         assert 100 < duration <= maximum, (name, duration)
+        if name in visitors:
+            assert duration < int(visitor_hold[1]), (name, duration)
         assert abs(duration - entry["durationMs"]) <= 0.51, name
         assert abs(rms - entry["rmsDb"]) < 0.03, (name, rms)
         assert abs(peak - entry["peakDb"]) < 0.03, (name, peak)
@@ -92,7 +105,7 @@ def check_effects():
     for name in common:
         read_effect(RAW / f"{name}.wav")
     assert {path.stem for path in RAW.glob("*.wav")} == set(effects + common)
-    print("36 animal, 24 instrument, 2 adventure effects and 3 interface effects verified")
+    print("36 animal, 24 instrument, 7 visitor, 2 adventure and 3 interface effects verified")
 
 
 def check_music():
@@ -101,7 +114,7 @@ def check_music():
     has_code(SOUND_JAVA, "int INSTRUMENT_GAME = 10;")
     has_code(SOUND_JAVA, "int RAIL_GAME = 4;")
     has_code(SOUND_JAVA, "int ANIMAL_GAME = 6;")
-    has_code(SOUND_JAVA, """if (currentGame == RAIL_GAME) return .24f;
+    has_code(SOUND_JAVA, """if (currentGame == RAIL_GAME) return .19f;
                            if (currentGame == ANIMAL_GAME) return .30f;
                            return .38f;""")
     has_code(SOUND_JAVA, "musicVolume() * (ducked ? .25f : quietMusic ? .42f : 1f)")

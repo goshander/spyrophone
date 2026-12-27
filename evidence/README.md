@@ -1,5 +1,15 @@
 # Verification notes
 
+## Version 3.2
+
+- The Samsung accepted the signed update over 3.1 with the same application ID, user ID and first installation time. The installed APK matched the release byte for byte. The system launcher chooser was set to Spyrophone again. Home returned to it. ADB long presses on the header and Menu each opened Android Settings, then Back returned to Spyrophone. The system media volume was unchanged
+- On a Samsung GT-S6102 running Android 2.3.6, the separate QA package completed two rides. [Six handset screenshots](rail-samsung.png) cover boarding, the freight train, the express, the vintage train, the pink passenger train and disembarking
+- The handset check collected 187 frames over the two rides. Matching unobscured wheel centers against the 32-angle strips gave about 56 pixels of track per second at cruising speed. All four wheels returned to their starting angles at the station. A few legacy framebuffer reads contained black scan lines. Those frames and samples with a passenger in front of a wheel were excluded from the measurement
+- An Android 35 emulator used a 240 × 320 game area, a temporary target of 24 and software rendering. The [silent 36-second screen recording](rail-drive-32.mp4) shows two rides. A complete ten-ride tour crossed all five expanded landscapes, met [28 trains](rail-visitors.png) and returned to the first stop. The train maintained a 23-pixel margin at the right edge
+- [Leaving and returning](rail-resume-32.png) covered boarding, a passing train and disembarking. Android mixer diagnostics showed a single passing horn, no replay after return and simultaneous playback of the player's whistle, the next horn and music. Host audio on the emulator was off
+- A separate emulator check restored the last winter leg near its final station. [Snowfall during arrival](rail-winter-32.png) remained visible across the screen on a fresh animation clock
+- JVM tests exercised 348 complete tours at different frame intervals, including occasional 100 ms steps. The art test measures clockwise movement across every pair of wheel frames, including the loop boundary, and checks for a stable transparent silhouette
+
 ## Version 3
 
 - An Android 2.3.3 (API 10) ARM emulator with a 240 × 320 screen installed version 3 over version 1. The APK used the normal Home manifest. Both launcher pages and all eleven games were opened and closed. [Game screens](gingerbread.png)

@@ -41,16 +41,21 @@ public final class Sound {
         1.59f, .62f, .84f, .96f, 1.19f, 1.36f, 1.51f, 1.71f
     };
     private static final int RAIL_GAME = 4;
+    private static final int[] VISITOR_HORNS = {
+        R.raw.horn_freight, R.raw.horn_shunter, R.raw.horn_work, R.raw.horn_express,
+        R.raw.horn_pink, R.raw.horn_commuter, R.raw.horn_steam
+    };
     private static final int ANIMAL_GAME = 6;
 
     private static float musicVolume() {
-        if (currentGame == RAIL_GAME) return .24f;
+        if (currentGame == RAIL_GAME) return .19f;
         if (currentGame == ANIMAL_GAME) return .30f;
         return .38f;
     }
 
     private static final int TAP_TAIL_MS = 110;
     private static final int MAX_EFFECT_DELAY_MS = 120;
+    private static final int VISITOR_HOLD_MS = 2000;
 
     private static final Handler worker;
     static {
@@ -80,6 +85,11 @@ public final class Sound {
     private static int animal;
     private static int currentGame;
     private static boolean quietMusic;
+    private static SoundPool visitorEffects;
+    private static final int[] visitorSamples = new int[VISITOR_HORNS.length];
+    private static final SparseBooleanArray loadedVisitors = new SparseBooleanArray();
+    private static int visitorStream;
+    private static long visitorUntil;
 
     private Sound() { }
 
@@ -100,11 +110,13 @@ public final class Sound {
                 }
                 loadEffects();
                 if (game != currentGame) {
+                    if (currentGame == RAIL_GAME) releaseVisitors();
                     if (currentGame == INSTRUMENT_GAME) for (int id : INSTRUMENTS) unload(id);
                     if (animal != 0) { unload(animal); animal = 0; }
                     currentGame = game;
                 }
                 if (game == INSTRUMENT_GAME) for (int id : INSTRUMENTS) load(id);
+                if (game == RAIL_GAME) loadVisitors();
                 requestFocus();
                 updateMusic();
             }
@@ -116,6 +128,7 @@ public final class Sound {
             public void run() {
                 active = false;
                 updateMusic();
+                releaseVisitors();
                 pendingResource = 0;
                 if (playingResource != R.raw.tap) stopEffect();
                 worker.removeCallbacks(restoreMusic);
@@ -175,6 +188,7 @@ public final class Sound {
                 stopEffect();
                 break;
         }
+        if (change != AudioManager.AUDIOFOCUS_GAIN) stopVisitor();
         updateMusic();
     }
 
@@ -304,6 +318,55 @@ public final class Sound {
     public static void win() { effect(R.raw.star, 0.62f, 1f); }
 
     public static void toot() { effect(R.raw.toot, .55f, 1f); }
+
+    private static void loadVisitors() {
+        if (visitorEffects != null) return;
+        visitorEffects = new SoundPool(1, AudioManager.STREAM_MUSIC, 0);
+        visitorEffects.setOnLoadCompleteListener(new SoundPool.OnLoadCompleteListener() {
+            public void onLoadComplete(SoundPool pool, int sampleId, int status) {
+                if (pool == visitorEffects && status == 0) loadedVisitors.put(sampleId, true);
+            }
+        });
+        for (int i = 0; i < VISITOR_HORNS.length; i++) {
+            try {
+                visitorSamples[i] = visitorEffects.load(context, VISITOR_HORNS[i], 1);
+            } catch (RuntimeException ignored) {
+                visitorSamples[i] = 0;
+            }
+        }
+    }
+
+    public static void visitor(final int engine) {
+        if (engine < 0 || engine >= VISITOR_HORNS.length) return;
+        final long requested = SystemClock.uptimeMillis();
+        worker.post(new Runnable() {
+            public void run() {
+                if (!active || !focused || ducked || currentGame != RAIL_GAME || visitorEffects == null) return;
+                long now = SystemClock.uptimeMillis();
+                if (now - requested > MAX_EFFECT_DELAY_MS || now < visitorUntil) return;
+                int sample = visitorSamples[engine];
+                if (sample == 0 || !loadedVisitors.get(sample)) return;
+                int started = visitorEffects.play(sample, .47f, .47f, 1, 0, 1f);
+                if (started == 0) return;
+                visitorStream = started;
+                visitorUntil = now + VISITOR_HOLD_MS;
+            }
+        });
+    }
+
+    private static void stopVisitor() {
+        if (visitorStream != 0) visitorEffects.stop(visitorStream);
+        visitorStream = 0;
+        visitorUntil = 0;
+    }
+
+    private static void releaseVisitors() {
+        if (visitorEffects == null) return;
+        stopVisitor();
+        visitorEffects.release();
+        visitorEffects = null;
+        loadedVisitors.clear();
+    }
 
     public static void portal() { effect(R.raw.portal, .55f, 1f); }
 

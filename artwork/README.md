@@ -7,7 +7,7 @@ Only the exported PNGs in `res/drawable-nodpi` are packaged. Originals, prompts,
 | Family | Art and source records |
 | --- | --- |
 | Home | [Game cards and dragon portrait](cards/), [instruments](instruments/README.md) |
-| Train | [Titipo and coach](journeys/pixel-lead/), [visitors](journeys/pixel-engines/README.md), [rolling stock](journeys/pixel-wagons/README.md), [passengers](journeys/passengers/README.md), [landscapes](journeys/scenery/manifest.json), [props](journeys/props/manifest.json), [depots](journeys/stations/) |
+| Train | [Titipo and coach](journeys/pixel-lead/), [visitors](journeys/pixel-engines/README.md), [rolling stock](journeys/pixel-wagons/README.md), [passing coaches and riders](journeys/passing-coaches/README.md), [passengers](journeys/passengers/README.md), [wheel and paw motion](journeys/motion/README.md), [landscapes](journeys/scenery/manifest.json), [extended landscapes](journeys/extended/README.md), [props](journeys/props/manifest.json), [depots](journeys/stations/) |
 | Dragon flight | [Ten registered poses and three panoramas](flight/PROVENANCE.md) |
 | Matching and sound | [48 pair pictures](pairs/), [36 animals](animals/README.md), [two more instrument pages](instruments/extra/README.md) |
 | Colors, butterflies and crystals | [Paint](play/PROVENANCE.md), [wing poses and meadows](butterfly/manifest.json), [additional gems](gems/) |

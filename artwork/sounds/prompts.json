@@ -370,5 +370,47 @@
       "description": "Fingerpicking on a single five-string bluegrass banjo, three separate notes in a quick rising roll, twangy bright metallic attack, short resonating drumhead sustain. Stop and let the last string ring. Isolated instrument sample for a preschool soundboard. Start immediately. Only this instrument, studio-quality recording, no speech, no accompaniment, no background noise."
     },
     "seconds": 2.4
+  },
+  "horn_freight": {
+    "seconds": 4.5,
+    "caption": {
+      "description": "Isolated sound effect, close microphone, clear studio quality. A loud powerful diesel FREIGHT TRAIN HORN, huge warm bass brassy multiple air horns blasting BWWAAAAAA across a rail yard. One second blast then a brief pause then a second long blast. The big train horn dominates the entire recording. Horn audible from the beginning. No talking or music."
+    }
+  },
+  "horn_shunter": {
+    "caption": {
+      "description": "A stocky yellow shunting locomotive sounds two widely separated short mid-low railway air horn bursts, boop ... BOOP. Sturdy reedy timbre, second honk a bit longer. Warm friendly yard engine signal. Isolated professional sound effect in a quiet open meadow, friendly for young children. Start after 0.06 seconds, leave the last 0.22 seconds quiet for natural decay. Clear single source. No music, speech, bells, ambience or rail clatter."
+    },
+    "seconds": 1.6
+  },
+  "horn_work": {
+    "caption": {
+      "description": "Small friendly rail maintenance engine gives two very short, punchy, cheerful pneumatic horn toots. Modest nasal midrange with a little puff of air after the second toot, like a small service truck on the railway. Isolated professional sound effect in a quiet open meadow, friendly for young children. Start after 0.06 seconds, leave the last 0.22 seconds quiet for natural decay. Clear single source. No music, speech, bells, ambience or rail clatter."
+    },
+    "seconds": 1.4
+  },
+  "horn_express": {
+    "seconds": 4.5,
+    "caption": {
+      "description": "Isolated sound effect, close microphone, clear studio quality. A high speed passenger express train blowing its loud double electric railway horn as it rushes past. A sharp clean high train horn tone, then a second longer one, bending down with an unmistakable fast Doppler pitch sweep. Horn audible from the beginning. No talking or music."
+    }
+  },
+  "horn_pink": {
+    "caption": {
+      "description": "A cheerful little pink passenger train gives a light and bright twin pip-pip greeting on its charming miniature pneumatic train whistle, second toot higher and sweeter with a hint of air. Compact and friendly. Isolated professional sound effect in a quiet open meadow, friendly for young children. Start after 0.06 seconds, leave the last 0.22 seconds quiet for natural decay. Clear single source. No music, speech, bells, ambience or rail clatter."
+    },
+    "seconds": 1.6
+  },
+  "horn_commuter": {
+    "seconds": 4.5,
+    "caption": {
+      "description": "Isolated sound effect, close microphone, clear studio quality. Close up, a regional passenger train blows its loud melodious two-tone European railway air horn. First one clear long mid pitch, then quickly a second one lower. Incoming commuter train signal followed by the natural decay. Horn audible from the beginning. No talking or music."
+    }
+  },
+  "horn_steam": {
+    "seconds": 4.5,
+    "caption": {
+      "description": "Isolated sound effect, close microphone, clear studio quality. Loud old-fashioned STEAM TRAIN WHISTLE sounding WOOOO-WOOOO with a big breathy chord of stacked steam pipes. Classic train steam whistle blows twice in quick succession, the first is long and airy, the second is short with a hiss at the end. Horn audible from the beginning. No talking or music."
+    }
   }
 }

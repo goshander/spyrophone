@@ -9,7 +9,7 @@ Each vehicle was cropped at its 50% alpha bounds and sampled with nearest-neighb
 | Resource | Vehicle | PNG size | Atlas crop |
 | --- | --- | --- | --- |
 | `railfriend6` | Steam | 51 × 44 | `446x387+45+100` |
-| `railfriend7` | Passenger coach | 60 × 39 | `486x315+521+172` |
+| `coach-v3.png` | Archived version 3 passenger coach, superseded by [four matched coaches](../passing-coaches/) | 60 × 39 | `486x315+521+172` |
 | `railfriend8` | Lift | 53 × 44 | `432x359+1050+129` |
 | `railfriend9` | Crate wagon | 62 × 38 | `462x286+30+612` |
 | `railfriend10` | Tanker | 62 × 38 | `468x288+526+610` |

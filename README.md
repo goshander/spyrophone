@@ -18,13 +18,13 @@ Choose a card to start. Tap **Еще игры** for the second shelf. The games 
 | Кристаллы | Repeat the glowing sequence. The grid grows from 2 × 2 to 3 × 3 and then 4 × 4 |
 | Раскраска | Pick one of 48 pictures, color enclosed regions and undo taps. Each picture keeps its own colors |
 | Музыка | Tap any of 24 instruments on four pages to hear it by itself |
-| Титипо | Tap three passengers to board. The train departs and unloads automatically. Collect stars and tap the train for its whistle |
+| Титипо | Tap three passengers to board. The train departs and unloads automatically. Watch for waving passengers and tap Titipo to whistle back at passing friends |
 | Пазлы | Swap pieces or open the picture for a hint. The 60-picture deck advances through 2 × 2, 3 × 3, 4 × 4 and 5 × 5, then stays at 5 × 5 |
 | Зверята | Find the matching portrait among the animals. Each of the 36 answers has its own sound |
 | Звезды | Count one to ten stars and choose from ten shuffled answers |
 | Спайро | Guide the little dragon to five gems. Missed gems return and a gem waits when the player pauses to think |
 
-[Ten train rides across five landscapes](evidence/routes.png) · [Four instrument pages](evidence/music.png) · [Puzzles and coloring](evidence/collection.png) · [Flight measurements](evidence/performance.md)
+[Titipo in motion](evidence/rail-drive-32.mp4) · [Oncoming trains](evidence/rail-visitors.png) · [Four instrument pages](evidence/music.png) · [Puzzles and coloring](evidence/collection.png) · [Flight measurements](evidence/performance.md)
 
 ## Installing and returning to Android
 
@@ -50,7 +50,7 @@ sh build.sh --check
 
 Both variants target API 10, use DEX 035 and carry a v1 signature. The build prefers an existing key in `.signing/`, then the local Android debug key. If neither exists it creates an ignored development key under `.signing/`. You can override the keystore, alias and password with `SPYROPHONE_KEYSTORE`, `SPYROPHONE_KEY_ALIAS` and `SPYROPHONE_KS_PASS`. Keep your signing key private. In-place updates require the same package and signing certificate. A local build made with a different key can be tested using `--check` without disturbing an installed release.
 
-The published build keeps the original installation's local Android development certificate to preserve progress. Use `sh tests/release.sh path/to/file.apk` to check a downloaded release against that certificate, version 3.0, the Home manifest, API 10 support and the absence of permissions. This check is expected to reject older releases and builds signed with any other key.
+The published build keeps the original installation's local Android development certificate to preserve progress. Use `sh tests/release.sh path/to/file.apk` to check a downloaded release against that certificate, version 3.2, the Home manifest, API 10 support and the absence of permissions. This check is expected to reject older releases and builds signed with any other key.
 
 For the original Samsung target, `sh install.sh` verifies the APK, the single connected phone, its model and Android version before updating with data preserved. Select a device explicitly with `SPYROPHONE_SERIAL` if multiple devices are connected. The optional `--remove-check` removes the test app only after comparing the installed test APK byte for byte with the local one.
 

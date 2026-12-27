@@ -21,7 +21,8 @@ final class Railway extends View implements Runnable {
     private static final int[] TRAINS = {
         R.drawable.railfriend0, R.drawable.railfriend1, R.drawable.railfriend2, R.drawable.railfriend3,
         R.drawable.railfriend4, R.drawable.railfriend5, R.drawable.railfriend6, R.drawable.railfriend7,
-        R.drawable.railfriend8, R.drawable.railfriend9, R.drawable.railfriend10, R.drawable.railfriend11
+        R.drawable.railfriend8, R.drawable.railfriend9, R.drawable.railfriend10, R.drawable.railfriend11,
+        R.drawable.railfriend12, R.drawable.railfriend13, R.drawable.railfriend14
     };
     private static final int[] GUESTS = {
         R.drawable.train1, R.drawable.train2, R.drawable.train3, R.drawable.train4, R.drawable.train5,
@@ -32,8 +33,11 @@ final class Railway extends View implements Runnable {
         {10, 12, 41, 27}, {18, 17, 43, 23}, {14, 13, 42, 26},
         {20, 10, 43, 26}, {17, 14, 40, 25}, {17, 12, 41, 26}
     };
-    private static final int[] STAR_X = {56, 179, 99};
-    private static final int[] STAR_Y = {31, 28, 33};
+    // top, width, height and four left edges inside the window frames
+    private static final int[] EXPRESS = {9, 9, 7, 19, 30, 42, 54};
+    private static final int[] PINK = {11, 9, 8, 18, 30, 41, 53};
+    private static final int[] BLUE = {10, 9, 8, 18, 30, 42, 54};
+    private static final int[] VINTAGE = {12, 8, 8, 16, 27, 38, 48};
     private static final int HEIGHT = 276, RAIL = 185, FAR_RAIL = 108;
     private static final int FRAME_MS = 34;
     private final Rail parent;
@@ -43,6 +47,12 @@ final class Railway extends View implements Runnable {
     private final Bitmap[] portraits = new Bitmap[GUESTS.length];
     private final Bitmap engine = picture(R.drawable.rail_lead);
     private final Bitmap carriage = picture(R.drawable.rail_coach);
+    private final Bitmap smiles = picture(R.drawable.rail_smile);
+    private final Bitmap riders = picture(R.drawable.rail_riders);
+    private final Bitmap paws = picture(R.drawable.rail_paws);
+    private final Bitmap marker = Bitmap.createScaledBitmap(engine, 34, 25, true);
+    private final RailWheels wheels = new RailWheels(picture(R.drawable.rail_wheel13),
+            picture(R.drawable.rail_wheel11));
     private final Bitmap bridge = picture(R.drawable.viaduct);
     private Bitmap station;
     private final Bitmap balloon = picture(R.drawable.balloon);
@@ -53,7 +63,8 @@ final class Railway extends View implements Runnable {
     private final Bitmap gullDown = picture(R.drawable.gull_down);
     private final Bitmap butterflyUp = picture(R.drawable.butterfly0_open);
     private final Bitmap butterflyDown = picture(R.drawable.butterfly0_closed);
-    private final Bitmap star = picture(R.drawable.gem3);
+    private final Rect source = new Rect();
+    private final Rect destination = new Rect();
     private final Paint brush = new Paint(Paint.ANTI_ALIAS_FLAG | Paint.FILTER_BITMAP_FLAG);
     private final RectF rect = new RectF();
     private final Path corners = new Path();
@@ -65,8 +76,6 @@ final class Railway extends View implements Runnable {
     private boolean running;
     private float clock;
     private float whistle;
-    private float shine;
-    private int won;
     private int downPhase;
     private int startGuest;
 
@@ -147,10 +156,10 @@ final class Railway extends View implements Runnable {
         float dt = Math.min(.1f, (now - last) * .001f);
         last = now;
         clock = (clock + dt) % 4096;
-        shine = Math.max(0, shine - dt);
         whistle = Math.max(0, whistle - dt);
         int previous = trip.phase;
         trip.step(dt);
+        if (trip.signal) Sound.visitor(trip.consist[0]);
         if (previous != trip.phase) {
             selectScenery();
             if (trip.phase == RailJourney.RIDE) whistle();
@@ -160,7 +169,7 @@ final class Railway extends View implements Runnable {
         invalidate();
         boolean busy = trip.phase == RailJourney.RIDE || trip.phase == RailJourney.GOODBYE
                 || trip.hop[0] + trip.hop[1] + trip.hop[2] + whistle > 0;
-        postDelayed(this, busy ? FRAME_MS : 64);
+        postDelayed(this, Math.max(1, (busy ? FRAME_MS : 64) - (SystemClock.uptimeMillis() - now)));
     }
 
     private void draw(Canvas canvas, Bitmap art, float x, float y, float w, float h) {
@@ -227,10 +236,11 @@ final class Railway extends View implements Runnable {
                 canvas.drawBitmap(snowman, snowX, 64, brush);
                 canvas.restore();
                 if (offset > 130 && offset < 402) puffs(canvas, 384 - offset, 43, 9);
+                int snowOrigin = 248 - offset % 248;
                 for (int i = 0; i < 21; i++) {
                     float descent = clock * (i % 2 == 0 ? 21 : 29) + i * 31;
                     brush.setColor(0xddffffff);
-                    canvas.drawCircle((i * 37 + 500 - offset + descent / 5) % 248,
+                    canvas.drawCircle((snowOrigin + 4 + i * 37 + descent / 5) % 248,
                             descent % 122, 1 + .6f * (i % 2), brush);
                 }
                 break;
@@ -240,7 +250,7 @@ final class Railway extends View implements Runnable {
                 float birdX = (clock * 28) % 335 - 27;
                 canvas.drawBitmap(clock % .52f < .26f ? gullUp : gullDown,
                         Math.round(birdX), 7 + Math.round(4 * (float)Math.sin(clock * 2)), null);
-                if (offset >= 206) {
+                if (offset >= 206 && offset < 524) {
                     int base = 93;
                     float leap = (float)Math.sin(Math.PI * smooth((offset - 206) / 230f));
                     canvas.save();
@@ -278,22 +288,57 @@ final class Railway extends View implements Runnable {
     private void pass(Canvas canvas) {
         if (trip.consist == null) return;
         int left = Math.round(trip.visitorX);
+        float travel = trip.visitorTravel();
         for (int i = 0; i < trip.consist.length; i++) {
             int id = trip.consist[i];
             Bitmap art = visitors[id];
             int top = FAR_RAIL - art.getHeight();
             if (left > -art.getWidth() && left < 241) {
                 if (id == 6) puffs(canvas, left + 15, top, 23);
+                if (i + 1 < trip.consist.length) {
+                    int hitch = left + art.getWidth();
+                    brush.setColor(0xff26253a);
+                    canvas.drawRect(hitch - 6, FAR_RAIL - 9, hitch + 5, FAR_RAIL - 6, brush);
+                }
                 canvas.drawBitmap(art, left, top, null);
+                wheels.visitor(canvas, id, left, FAR_RAIL, travel);
+                if (id == 7 || id >= 12) passengers(canvas, id, left, top, i);
                 if (id == 2 && clock % .6f < .28f) light(canvas, left + 29, top + 10, 5);
             }
             left += art.getWidth() - 1;
         }
     }
 
-    private void wheel(Canvas canvas, int x, int y, float dx, float dy) {
-        brush.setColor(0xffb3abb2);
-        canvas.drawLine(x - dx, y - dy, x + dx, y + dy, brush);
+    private void passengers(Canvas canvas, int id, int left, int top, int car) {
+        int[] windows = id == 12 ? EXPRESS : id == 13 ? PINK : id == 14 ? VINTAGE : BLUE;
+        int start = (int) (trip.seed & 7) + trip.pass * 5 + trip.route + trip.leg * 3 + car * 4;
+        int y = top + windows[0];
+        for (int i = 0; i < 4; i++) {
+            int face = (start + i) % 9;
+            int x = left + windows[i + 3];
+            int nod = ((Math.round(trip.visitorX) + 37 * face) & 127) < 38 ? 1 : 0;
+            source.set(face * 10, 0, face * 10 + 10, 9 - nod);
+            destination.set(x, y + nod, x + windows[1], y + windows[2]);
+            brush.setColor(0xffffffff);
+            canvas.drawBitmap(riders, source, destination, brush);
+        }
+    }
+
+    private void smile(Canvas canvas, int front, int top) {
+        int pose = trip.smile();
+        if (trip.phase == RailJourney.GOODBYE || whistle > 0) pose = Math.max(pose, 2);
+        brush.setColor(0xfffff9f1);
+        canvas.drawRect(front + 63, top + 45, front + 80, top + 54, brush);
+        source.set(18 * pose, 0, 18 * (pose + 1), 9);
+        destination.set(front + 62, top + 45, front + 80, top + 54);
+        canvas.drawBitmap(smiles, source, destination, null);
+        if (pose >= 2) {
+            brush.setColor(pose == 3 ? 0xbaff9487 : 0x7affab9e);
+            rect.set(front + 55, top + 47, front + 62, top + 50);
+            canvas.drawOval(rect, brush);
+            rect.offset(25, 0);
+            canvas.drawOval(rect, brush);
+        }
     }
 
     private void train(Canvas canvas, int left) {
@@ -301,19 +346,24 @@ final class Railway extends View implements Runnable {
         int top = RAIL - engine.getHeight();
         canvas.drawBitmap(carriage, left, RAIL - carriage.getHeight(), null);
         canvas.drawBitmap(engine, front, top, null);
-        float dx = (float)Math.cos(trip.distance / 6) * 3;
-        float dy = (float)Math.sin(trip.distance / 6) * 3;
-        wheel(canvas, front + 14, top + 58, dx, dy);
-        wheel(canvas, front + 40, top + 58, dx, dy);
-        wheel(canvas, left + 21, RAIL - 6, dx, dy);
-        wheel(canvas, left + 89, RAIL - 6, dx, dy);
+        wheels.train(canvas, front, left, RAIL, trip.distance);
+        smile(canvas, front, top);
         if (whistle > 0 || landscape == 2) {
             float radius = whistle > 0 ? 6 + 3 * (float)Math.cos(whistle * 18) : 5;
             light(canvas, front + 68, top + 9, radius);
         }
-        if (whistle > .1f && whistle < .62f) {
-            int x = front + 68;
-            draw(canvas, star, x - 5, top - 4 - 31 * (.62f - whistle), 13, 13);
+        if (whistle > 0) {
+            float radius = 9 + (.74f - whistle) * 13;
+            brush.setStyle(Paint.Style.STROKE);
+            brush.setStrokeWidth(1.7f);
+            brush.setColor(0xffffefa3);
+            brush.setAlpha(Math.min(255, (int) (whistle * 540)));
+            rect.set(front + 68 - radius, top + 9 - radius, front + 68 + radius, top + 9 + radius);
+            canvas.drawArc(rect, 210, 105, false, brush);
+            rect.inset(-4, -4);
+            canvas.drawArc(rect, 217, 91, false, brush);
+            brush.setStrokeWidth(1);
+            brush.setStyle(Paint.Style.FILL);
         }
         if (clock % 3.73f < .10f) {
             brush.setColor(0xfffff8f6);
@@ -331,6 +381,30 @@ final class Railway extends View implements Runnable {
         }
     }
 
+    private void inWindow(Canvas canvas, int id, int seat, int window) {
+        int top = RAIL - 31;
+        if (trip.phase != RailJourney.RIDE) {
+            canvas.drawBitmap(portraits[id], window - 12, top, null);
+            return;
+        }
+        float motion = Math.min(1, trip.speed / 18);
+        float nod = motion * .7f * (1 - (float)Math.cos(trip.distance * .083f + seat * 1.9f + id));
+        float look = motion * .9f * (float)Math.sin(trip.distance * .044f + id * 1.7f);
+        float wave = trip.wave(seat);
+        float lift = smooth(Math.min(wave, 1 - wave) * 5);
+        canvas.save();
+        canvas.clipRect(window - 13, top, window + 13, top + 13);
+        draw(canvas, portraits[id], window - 12 + look + lift, top + nod, 23, 13);
+        if (lift > 0) {
+            float x = window - 12 + 1.3f * (float)Math.sin(4 * Math.PI * wave);
+            float y = top + 13 - 9 * lift;
+            source.set(id * 8, 0, id * 8 + 8, 9);
+            rect.set(x, y, x + 8, y + 9);
+            canvas.drawBitmap(paws, source, rect, brush);
+        }
+        canvas.restore();
+    }
+
     private void passenger(Canvas canvas, int i, int left) {
         int id = trip.guests[i];
         Bitmap guest = friends[id];
@@ -341,7 +415,7 @@ final class Railway extends View implements Runnable {
             progress = 1 - smooth((trip.farewell - i * .22f) / .64f);
         }
         if (progress >= 1) {
-            canvas.drawBitmap(portraits[id], window - 12, RAIL - 31, null);
+            inWindow(canvas, id, seat, window);
             return;
         }
         float platform = 40 + i * 80;
@@ -378,24 +452,7 @@ final class Railway extends View implements Runnable {
             brush.setColor(i <= trip.leg ? 0xffffe596 : 0xffdad4fa);
             canvas.drawCircle(x, 238.5f, 3, brush);
         }
-        draw(canvas, star, 18 + 182 * fraction, 227, 23, 23);
-        int index = trip.star();
-        if (index >= 0) {
-            float half = 19 + 2 * (float)Math.sin(clock * 7);
-            float x = STAR_X[index], y = STAR_Y[index];
-            brush.setColor(0x75462056);
-            canvas.drawCircle(x, y, half + 2, brush);
-            light(canvas, x - half + 1, y - 10, 4);
-            light(canvas, x + half, y + 8, 3);
-            draw(canvas, star, STAR_X[index] - half, STAR_Y[index] - half, half * 2, half * 2);
-        }
-        if (shine > 0) {
-            float t = smooth(shine / .64f);
-            float goal = 178.5f + won * 23;
-            float x = goal + t * (STAR_X[won] - goal);
-            float y = (STAR_Y[won] + 13) * t - 13;
-            draw(canvas, star, x - 14, y - 14, 28, 28);
-        }
+        canvas.drawBitmap(marker, Math.round(12 + 182 * fraction), 224, null);
     }
 
     @Override protected void onDraw(Canvas canvas) {
@@ -445,14 +502,7 @@ final class Railway extends View implements Runnable {
             downPhase = trip.phase;
             startGuest = y >= 194 ? index : -1;
             if (trip.phase == RailJourney.RIDE) {
-                int target = trip.star();
-                if (target >= 0 && Math.abs(x - STAR_X[target]) < 39
-                        && Math.abs(y - STAR_Y[target]) < 39 && trip.catchStar()) {
-                    won = target;
-                    shine = .64f;
-                    Sound.win();
-                    parent.updatePanel();
-                } else if (y > FAR_RAIL && y < RAIL + 36) whistle();
+                if (y > FAR_RAIL && y < RAIL + 70) whistle();
                 else Sound.tap();
             } else if (trip.phase == RailJourney.GOODBYE) Sound.tap();
         } else if (event.getActionMasked() == MotionEvent.ACTION_UP && downPhase == trip.phase) {

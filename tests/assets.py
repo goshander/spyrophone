@@ -30,14 +30,22 @@ def check_art():
     assert len(routes) == 5
     for route in routes:
         verify(scenery / route["source"], route["sourceSha256"])
+        verify(scenery / route["firstPanel"], route["firstPanelSha256"])
+        verify(scenery / route["extension"], route["extensionSha256"])
         verify(scenery / route["runtime"], route["runtimeSha256"])
+        assert route["runtime"] == f'../../../res/drawable-nodpi/scene{route["route"]}.png'
     code = "\n".join(f.read_text() for f in ROOT.glob("*.java"))
     code += (ROOT / "AndroidManifest.xml").read_text()
     required = set(re.findall(r"(?:R\.drawable\.|@drawable/)(\w+)", code))
     present = {f.stem for f in DRAWABLE.glob("*.png")}
     assert present == required, present ^ required
     shapes = {"rail_lead": (90, 65), "rail_coach": (114, 47)}
-    shapes.update({f"scene{i}": (720, 276) for i in range(5)})
+    shapes.update({f"scene{i}": (1368, 276) for i in range(5)})
+    shapes.update({"rail_smile": (72, 9), "rail_riders": (90, 9)})
+    shapes.update({"rail_wheel13": (13 * 32, 13), "rail_wheel11": (11 * 32, 11), "rail_paws": (8 * 9, 9)})
+    stock = [(70, 41), (70, 40), (70, 42), (70, 32), (70, 39), (70, 36), (51, 44),
+             (70, 34), (53, 44), (62, 38), (62, 38), (63, 34), (70, 30), (70, 36), (70, 36)]
+    shapes.update({f"railfriend{i}": size for i, size in enumerate(stock)})
     shapes.update({f"instrument{i}": (108, 108) for i in range(24)})
     for name in sorted(present):
         data = (DRAWABLE / (name + ".png")).read_bytes()
@@ -45,8 +53,8 @@ def check_art():
         width, height = struct.unpack_from(">II", data, 16)
         if name in shapes:
             assert (width, height) == shapes[name], name
-        if name.startswith("railfriend"):
-            assert 51 <= width <= 70 and 32 <= height <= 44, name
+        if name.startswith(("railfriend", "rail_wheel", "rail_paws")):
+            assert data[25] == 6, f"{name} must preserve RGBA transparency"
     with ZipFile(ROOT / "out/spyrophone.apk") as apk:
         pngs = {Path(p).stem for p in apk.namelist() if p.endswith(".png")}
         assert pngs == present, pngs ^ present

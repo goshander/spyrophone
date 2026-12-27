@@ -16,7 +16,38 @@ public final class CollectionTest {
         return ImageIO.read(new File("res/drawable-nodpi/" + name + ".png"));
     }
 
+    private static void steelWheel(int size) throws Exception {
+        BufferedImage art = image("rail_wheel" + size);
+        int frames = 32, r = size / 2;
+        require(art.getWidth() == frames * size && art.getHeight() == size, "broken wheel strip");
+        double[] axial = new double[frames], diagonal = new double[frames];
+        for (int y = -r; y <= r; y++) for (int x = -r; x <= r; x++) {
+            int alpha = art.getRGB(r + x, r + y) >>> 24;
+            if (Math.abs(x) == r && Math.abs(y) == r) require(alpha < 12, "square wheel corner");
+            for (int f = 0; f < frames; f++) {
+                int pixel = art.getRGB(f * size + r + x, r + y);
+                require((pixel >>> 24) == alpha, "wheel outline wobbled");
+                if (Math.hypot(x, y) >= r - .5) continue;
+                int light = (pixel >>> 8) & 255;
+                axial[f] += light * (x * x - y * y);
+                diagonal[f] += light * 2 * x * y;
+            }
+        }
+        // remove stationary lighting, then measure the crossbar angle modulo a half turn
+        double a = Arrays.stream(axial).average().getAsDouble();
+        double b = Arrays.stream(diagonal).average().getAsDouble();
+        double previous = Math.atan2(diagonal[frames - 1] - b, axial[frames - 1] - a);
+        for (int f = 0; f < frames; f++) {
+            double angle = Math.atan2(diagonal[f] - b, axial[f] - a);
+            double step = Math.toDegrees(Math.IEEEremainder(angle - previous, Math.PI * 2)) / 2;
+            require(step > 8 && step < 15, "wheel paused, skipped or reversed at frame " + f);
+            previous = angle;
+        }
+    }
+
     public static void main(String[] args) throws Exception {
+        steelWheel(13);
+        steelWheel(11);
         Set<Integer> ids = new HashSet<Integer>();
         Set<Integer> pixels = new HashSet<Integer>();
         require(PuzzleArt.PICTURES.length == 60, "expected 60 distinct pictures");
@@ -112,6 +143,6 @@ public final class CollectionTest {
             require(Arrays.equals(original, current), "undo must restore page");
         }
         require(sheet == 0, "broken album wrap");
-        System.out.println("60 puzzles, 36 animals, 48 rounded pairs, 10 wing poses, seamless skies and 48 coloring pages passed");
+        System.out.println("Two 32-frame wheel cycles, 60 puzzles, 36 animals, 48 rounded pairs, 10 wing poses, seamless skies and 48 coloring pages passed");
     }
 }

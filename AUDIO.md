@@ -44,15 +44,17 @@ ffmpeg -i "$source_mp3" -map 0:a:0 -vn -map_metadata -1 \
 
 ## Generated effects
 
-The Sound plugin generated 36 isolated animal sounds, 24 instrument samples and two adventure effects. Titipo's train whistle plays on departure or when the player taps the train, and the dragon flight portal has its own sound. Original WAV files, generation prompts, source and export hashes, and measured export levels are recorded with the assets. [Originals](artwork/sounds/original), [prompts](artwork/sounds/prompts.json), [manifest](artwork/sounds/manifest.json)
+The Sound plugin generated 36 isolated animal sounds, 24 instrument samples, seven passing train horns and two adventure effects. Titipo's train whistle plays on departure or when the player taps the train, and the dragon flight portal has its own sound. Original WAV files, generation prompts, source and export hashes, and measured export levels are recorded with the assets. [Originals](artwork/sounds/original), [prompts](artwork/sounds/prompts.json), [manifest](artwork/sounds/manifest.json)
+
+Each passing engine has a separate cue for freight, shunting, work, express, pink passenger, blue commuter or steam service. The horns last 1,006 to 1,950 ms and measure −24 dBFS RMS before playback gain.
 
 For quiet species, cues include associated foley such as movement and wing sounds. The exported clips use 22.05 kHz mono 16-bit PCM. Animal sounds last 212 to 1,070 ms, and instrument samples last 488 to 1,950 ms. The train whistle is 794 ms and the portal is 1,195 ms. Generated clips peak at or below −9.9 dBFS before playback gain.
 
 ## Playback and checks
 
-All tracks use 32 kHz mono AAC-LC at about 64 kbps. Music loops at a gain of 0.38 except in Titipo (0.24, down 4 dB) and Animals (0.30, down 2 dB). During a successful animal cue, its backing track drops to 0.126 for 1,080 ms. A separate Android ducking request reduces the base gain to one quarter. These changes apply inside the app. No code changes the device volume.
+All tracks use 32 kHz mono AAC-LC at about 64 kbps. Music loops at a gain of 0.38 except in Titipo (0.19, down 6 dB) and Animals (0.30, down 2 dB). During a successful animal cue, its backing track drops to 0.126 for 1,080 ms. A separate Android ducking request reduces the base gain to one quarter. These changes apply inside the app. No code changes the device volume.
 
-A single effect plays at a time. Animal cues play at 0.74 (up 1.5 dB), instruments and wins at 0.62, taps at 0.65, crystals, the train whistle and the portal at 0.55. The sixteen crystals use sixteen playback rates of the same confirmation recording. The soundboard loads the 24 samples on entry and unloads them on exit. Only the current animal sound is kept ready for a correct answer.
+The main effects channel plays one sound at a time. A second channel in Titipo plays the visiting engine at 0.47 so the player can whistle back without interrupting the greeting. Animal cues play at 0.74 (up 1.5 dB), instruments and wins at 0.62, taps at 0.65, crystals, the train whistle and the portal at 0.55. The sixteen crystals use sixteen playback rates of the same confirmation recording. The soundboard loads the 24 samples on entry and unloads them on exit. Only the current animal sound is kept ready for a correct answer.
 
 The stock music lasts 39.52 to 64.00 seconds per track and measures −23.5 to −19.7 dBFS RMS before app gain. Its decoded sample peaks are at or below −4.4 dBFS. The current Titipo opening measures −26.1 LUFS integrated, compared with −23.5 LUFS for the previous export. It measures −25.9 dBFS RMS and −13.9 dBTP before app gain.
 
